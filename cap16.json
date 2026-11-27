@@ -1,0 +1,802 @@
+{
+"title": "Cap 16: Escritores e seus livros maravilhosos",
+"type": "quiz",
+"resumo": [
+{
+"titulo": "O Prêmio Jabuti",
+"texto": "O Prêmio Jabuti é a mais importante e tradicional premiação literária do Brasil, organizada pela Câmara Brasileira do Livro desde 1959. Considerado o Oscar da Literatura, entrega uma estatueta em formato de jabuti aos ganhadores."
+},
+{
+"titulo": "Escritores Premiados da Literatura Infantojuvenil",
+"texto": "Entre os autores brasileiros premiados com o Jabuti destacam-se Ana Maria Machado (nascida no Rio de Janeiro em 1941, vencedora três vezes, autora de Bisa Bia, Bisa Bel), Cecília Meireles (nascida no Rio de Janeiro em 1901 e falecida em 1964, vencedora de tradução por Poemas de Israel e autora de Ou isto ou aquilo) e Pedro Bandeira (nascido em São Paulo em 1942, autor de O fantástico mistério de Feiurinha)."
+},
+{
+"titulo": "Biografia de Ziraldo: Origem e Múltiplas Profissões",
+"texto": "Ziraldo Alves Pinto nasceu em 24 de outubro de 1932, em Caratinga (MG), e faleceu em 2024. Iniciou sua carreira nos anos 1950 em jornais e revistas como Jornal do Brasil, O Cruzeiro e Folha de Minas, atuando como pintor, cartazista, jornalista, teatrólogo, chargista, caricaturista e escritor."
+},
+{
+"titulo": "As Grandes Obras e o Reconhecimento de Ziraldo",
+"texto": "Ziraldo ficou famoso nos anos 1960 com A turma do Pererê, a primeira revista em quadrinhos brasileira feita por um só autor. Publicou seu primeiro livro infantil, Flicts, em 1969, e lançou O Menino Maluquinho em 1980, obra adaptada para teatro, quadrinhos, ópera infantil, videogame, internet e cinema. Também ilustrou o primeiro livro infantil brasileiro com versão integral on-line."
+},
+{
+"titulo": "Autobiografia de Ruth Rocha: Infância e Família",
+"texto": "Ruth Rocha nasceu em São Paulo, em 2 de março de 1931. Teve uma infância alegre cercada de livros e gibis no bairro de Vila Mariana, onde estudou no Colégio Bandeirantes. É filha de Esther e Álvaro, tem quatro irmãos (Eliana, Alexandre, Álvaro e Rilda), uma filha (Mariana) e dois netos (Pedro e Miguel)."
+},
+{
+"titulo": "Carreira e Obras de Ruth Rocha",
+"texto": "Influenciada por Monteiro Lobato, Ruth Rocha publicou suas primeiras histórias a partir de 1969 na revista Recreio, da Editora Abril, que ajudou a criar. Seu primeiro livro, Palavras, muitas palavras, saiu em 1976. Com mais de 130 títulos publicados — incluindo Marcelo, marmelo, martelo —, tem obras traduzidas para idiomas como basco, urdu e chinês."
+},
+{
+"titulo": "O Gênero Biografia",
+"texto": "A biografia é um texto que relata fatos e fases importantes da vida de uma pessoa em ordem cronológica, utilizando datas para situar os acontecimentos no tempo. É escrita em terceira pessoa a partir de pesquisas em fontes primárias (livros, revistas, textos da internet, diários, vídeos e entrevistas), com a maioria dos verbos no passado."
+},
+{
+"titulo": "Diferença entre Biografia e Autobiografia",
+"texto": "Enquanto a biografia é escrita por alguém que pesquisa e narra a vida de outra pessoa em terceira pessoa, a autobiografia é escrita pelo próprio biografado, que relata fatos da sua própria vida utilizando a primeira pessoa."
+},
+{
+"titulo": "Sujeito e Predicado na Oração",
+"texto": "Oração é uma frase ou parte de uma frase que contém um verbo, formada por sujeito e predicado. O sujeito é o termo sobre o qual se declara algo e concorda com o verbo em pessoa e número; o predicado é tudo aquilo que se fala a respeito do sujeito e contém obrigatoriamente um verbo."
+},
+{
+"titulo": "Autorretratos na Pintura e Minidicionário",
+"texto": "Na pintura, o autorretrato ocorre quando o artista representa a si mesmo, como em Autorretrato com macacos (1943), de Frida Kahlo, e Autorretrato com chapéu de palha (1887), de Vincent van Gogh. O capítulo também apresenta o minidicionário com os verbetes buffet, demandar, impecável, literalmente, mero, ranking e tiragem."
+}
+],
+"questions": [
+{
+"question": "Qual entidade organiza o Prêmio Jabuti desde 1959?",
+"options": [
+"Academia Brasileira de Letras",
+"Câmara Brasileira do Livro",
+"Fundação Biblioteca Nacional",
+"Editora Abril"
+],
+"hint": "É a organização responsável pela mais tradicional premiação literária do país.",
+"correct_answer": "Câmara Brasileira do Livro"
+},
+{
+"question": "Como o Prêmio Jabuti é popularmente conhecido segundo o texto?",
+"options": [
+"O Nobel das Letras",
+"O Oscar da Literatura",
+"O Troféu das Artes",
+"A Medalha dos Escritores"
+],
+"hint": "Faz referência à mais famosa premiação do cinema.",
+"correct_answer": "O Oscar da Literatura"
+},
+{
+"question": "Quantas vezes Ana Maria Machado ganhou o Prêmio Jabuti?",
+"options": [
+"Uma vez",
+"Duas vezes",
+"Três vezes",
+"Quatro vezes"
+],
+"hint": "O número de vitórias está mencionado na apresentação da autora no início do capítulo.",
+"correct_answer": "Três vezes"
+},
+{
+"question": "Qual obra de destaque de Ana Maria Machado é citada como um dos dez livros infantojuvenis mais importantes do Brasil?",
+"options": [
+"Ou isto ou aquilo",
+"Bisa Bia, Bisa Bel",
+"Marcelo, marmelo, martelo",
+"O fantástico mistério de Feiurinha"
+],
+"hint": "A capa do livro mostra uma menina com duas trancinhas e ilustrações de Mariana Newlands.",
+"correct_answer": "Bisa Bia, Bisa Bel"
+},
+{
+"question": "Em que categoria Cecília Meireles ganhou o Prêmio Jabuti?",
+"options": [
+"Poesia infantil",
+"Romance juvenil",
+"Tradução da obra literária Poemas de Israel",
+"Ilustração de livro infantil"
+],
+"hint": "Ela foi premiada por verter para o português uma obra chamada Poemas de Israel.",
+"correct_answer": "Tradução da obra literária Poemas de Israel"
+},
+{
+"question": "Onde e quando nasceu o escritor Pedro Bandeira?",
+"options": [
+"No Rio de Janeiro, em 1941",
+"Em São Paulo, em 1942",
+"Em Caratinga, em 1932",
+"Em São Paulo, em 1931"
+],
+"hint": "Ele nasceu um ano depois de Ana Maria Machado, na capital paulista.",
+"correct_answer": "Em São Paulo, em 1942"
+},
+{
+"question": "Qual obra de destaque de Pedro Bandeira é apresentada na abertura do capítulo?",
+"options": [
+"O Menino Maluquinho",
+"O pequeno príncipe",
+"O fantástico mistério de Feiurinha",
+"Palavras, muitas palavras"
+],
+"hint": "O livro tem ilustrações de Avelino Guedes e capa amarela com borda vermelha.",
+"correct_answer": "O fantástico mistério de Feiurinha"
+},
+{
+"question": "Qual é o nome completo de Ziraldo e sua cidade natal?",
+"options": [
+"Ziraldo Alves Pinto, nascido em Caratinga, Minas Gerais",
+"Ziraldo Pinto Alves, nascido no Rio de Janeiro",
+"Ziraldo Monteiro Pinto, nascido em Belo Horizonte",
+"Ziraldo Silva Pinto, nascido em São Paulo"
+],
+"hint": "Ele nasceu em 24 de outubro de 1932 em um município mineiro.",
+"correct_answer": "Ziraldo Alves Pinto, nascido em Caratinga, Minas Gerais"
+},
+{
+"question": "Em que década e veículos Ziraldo iniciou sua carreira?",
+"options": [
+"Nos anos 1960, na revista Recreio",
+"Nos anos 1950, em jornais e revistas como Jornal do Brasil, O Cruzeiro e Folha de Minas",
+"Nos anos 1970, na Editora Salamandra",
+"Nos anos 1980, no cinema e no teatro"
+],
+"hint": "Foi na década seguinte à dos anos 1940, atuando na imprensa escrita.",
+"correct_answer": "Nos anos 1950, em jornais e revistas como Jornal do Brasil, O Cruzeiro e Folha de Minas"
+},
+{
+"question": "De acordo com a atividade sobre as profissões de Ziraldo, o que faz um chargista?",
+"options": [
+"Projeta ou desenha cartazes",
+"Escreve peças e roteiros",
+"Faz desenhos para representar algum acontecimento",
+"Faz desenhos de personagens com características exageradas"
+],
+"hint": "Diferencia-se do caricaturista por retratar situações ou fatos ocorridos.",
+"correct_answer": "Faz desenhos para representar algum acontecimento"
+},
+{
+"question": "Qual é a definição dada no texto para a profissão de caricaturista?",
+"options": [
+"Faz desenhos de personagens com características exageradas",
+"Escreve peças e roteiros",
+"Projeta ou desenha cartazes",
+"Faz desenhos para representar algum acontecimento"
+],
+"hint": "Foca no exagero dos traços de uma figura ou personagem.",
+"correct_answer": "Faz desenhos de personagens com características exageradas"
+},
+{
+"question": "Qual é a função de um teatrólogo segundo o capítulo?",
+"options": [
+"Projeta ou desenha cartazes",
+"Escreve peças e roteiros",
+"Ilustra livros digitais",
+"Traduz poemas estrangeiros"
+],
+"hint": "Relaciona-se diretamente com a produção de textos para o teatro.",
+"correct_answer": "Escreve peças e roteiros"
+},
+{
+"question": "Qual obra tornou Ziraldo famoso nos anos 1960?",
+"options": [
+"O Menino Maluquinho",
+"Flicts",
+"A turma do Pererê",
+"Um menino chamado Raddysson"
+],
+"hint": "Foi a primeira revista em quadrinhos brasileira feita por um só autor.",
+"correct_answer": "A turma do Pererê"
+},
+{
+"question": "Qual foi o primeiro livro infantil publicado por Ziraldo e em que ano isso ocorreu?",
+"options": [
+"O Menino Maluquinho, em 1980",
+"Flicts, em 1969",
+"A turma do Pererê, em 1960",
+"Palavras, muitas palavras, em 1976"
+],
+"hint": "Foi publicado no final da década de 1960 e conquistou fãs em todo o mundo.",
+"correct_answer": "Flicts, em 1969"
+},
+{
+"question": "Em que ano Ziraldo lançou O Menino Maluquinho?",
+"options": [
+"1969",
+"1976",
+"1979",
+"1980"
+],
+"hint": "O lançamento aconteceu um ano depois de ele passar a se concentrar na produção de livros para crianças em 1979.",
+"correct_answer": "1980"
+},
+{
+"question": "Para quais linguagens O Menino Maluquinho já foi adaptado segundo a biografia?",
+"options": [
+"Teatro, quadrinhos, ópera infantil, videogame, internet e cinema",
+"Apenas cinema e televisão",
+"Novela, rádio, circo e balé",
+"Somente quadrinhos e desenho animado"
+],
+"hint": "São seis diferentes formas de arte e mídia citadas no texto.",
+"correct_answer": "Teatro, quadrinhos, ópera infantil, videogame, internet e cinema"
+},
+{
+"question": "Qual iniciativa pioneira de Ziraldo na internet é destacada em sua biografia?",
+"options": [
+"Criou a primeira revista digital de notícias",
+"Ilustrou o primeiro livro infantil brasileiro com versão integral on-line",
+"Traduziu seus livros para o basco pela internet",
+"Fundou um museu virtual de quadrinhos"
+],
+"hint": "Envolve a disponibilização completa de uma obra infantil ilustrada na rede.",
+"correct_answer": "Ilustrou o primeiro livro infantil brasileiro com versão integral on-line"
+},
+{
+"question": "Para quais idiomas os trabalhos de Ziraldo foram traduzidos conforme citado no texto?",
+"options": [
+"Inglês, espanhol, alemão, francês, italiano e basco",
+"Inglês, urdu, chinês e basco",
+"Japonês, russo, árabe e francês",
+"Espanhol, português de Portugal, holandês e grego"
+],
+"hint": "São seis idiomas, incluindo uma língua falada no País Basco.",
+"correct_answer": "Inglês, espanhol, alemão, francês, italiano e basco"
+},
+{
+"question": "Quando e onde nasceu a escritora Ruth Rocha?",
+"options": [
+"Em 24 de outubro de 1932, em Caratinga",
+"Em 2 de março de 1931, na cidade de São Paulo",
+"Em 1941, no Rio de Janeiro",
+"Em 1942, em São Paulo"
+],
+"hint": "A data aparece logo no primeiro parágrafo de sua autobiografia.",
+"correct_answer": "Em 2 de março de 1931, na cidade de São Paulo"
+},
+{
+"question": "Em que bairro Ruth Rocha morava e em qual escola estudava na infância?",
+"options": [
+"Morava na Vila Mariana e estudava no Colégio Bandeirantes",
+"Morava em Copacabana e estudava no Colégio Pedro II",
+"Morava em Pinheiros e estudava no Colégio Santa Cruz",
+"Morava no Ipiranga e estudava no Colégio São Luís"
+],
+"hint": "O bairro tinha muitas chácaras naquela época.",
+"correct_answer": "Morava na Vila Mariana e estudava no Colégio Bandeirantes"
+},
+{
+"question": "Como Ruth Rocha define a palavra 'gibis' em sua autobiografia?",
+"options": [
+"Livros didáticos ilustrados",
+"Como os brasileiros chamam as revistas de histórias em quadrinhos",
+"Pequenos contos de fadas",
+"Dicionários infantis"
+],
+"hint": "Ela menciona que sua infância foi repleta de livros e gibis.",
+"correct_answer": "Como os brasileiros chamam as revistas de histórias em quadrinhos"
+},
+{
+"question": "Quais são os nomes dos pais, da filha e dos netos de Ruth Rocha?",
+"options": [
+"Pais: Esther e Álvaro; filha: Mariana; netos: Pedro e Miguel",
+"Pais: Eliana e Alexandre; filha: Rilda; netos: Álvaro e Pedro",
+"Pais: Mariana e Pedro; filha: Esther; netos: Miguel e Álvaro",
+"Pais: Rilda e Álvaro; filha: Eliana; netos: Alexandre e Miguel"
+],
+"hint": "Seus irmãos se chamam Eliana, Alexandre, Álvaro e Rilda.",
+"correct_answer": "Pais: Esther e Álvaro; filha: Mariana; netos: Pedro e Miguel"
+},
+{
+"question": "Em que ano e em qual revista foram publicadas as primeiras histórias de Ruth Rocha?",
+"options": [
+"Em 1976, na revista O Cruzeiro",
+"A partir de 1969, na revista infantil Recreio",
+"Em 1980, na Folha de Minas",
+"Em 1959, no Jornal do Brasil"
+],
+"hint": "Foi uma revista infantil da Editora Abril que ela mesma ajudou a criar.",
+"correct_answer": "A partir de 1969, na revista infantil Recreio"
+},
+{
+"question": "Qual foi o primeiro livro publicado por Ruth Rocha e em que ano saiu?",
+"options": [
+"Marcelo, marmelo, martelo, em 1969",
+"Palavras, muitas palavras, em 1976",
+"Bisa Bia, Bisa Bel, em 1980",
+"Flicts, em 1976"
+],
+"hint": "O título repete a palavra 'palavras'.",
+"correct_answer": "Palavras, muitas palavras, em 1976"
+},
+{
+"question": "Quem foi a grande influência literária de Ruth Rocha mencionada no exercício da página 121?",
+"options": [
+"Cecília Meireles",
+"Ziraldo",
+"Monteiro Lobato",
+"Pedro Bandeira"
+],
+"hint": "A frase do exercício diz que ele foi a grande influência da autora.",
+"correct_answer": "Monteiro Lobato"
+},
+{
+"question": "Quais idiomas diferentes são citados por Ruth Rocha como línguas para as quais seus livros foram traduzidos?",
+"options": [
+"Basco, urdu e chinês",
+"Inglês, alemão e italiano",
+"Francês, espanhol e russo",
+"Japonês, árabe e grego"
+],
+"hint": "São três idiomas mencionados no final de sua autobiografia.",
+"correct_answer": "Basco, urdu e chinês"
+},
+{
+"question": "Qual é a principal diferença entre uma biografia e uma autobiografia?",
+"options": [
+"A biografia é fictícia e a autobiografia é real",
+"Na biografia, alguém escreve sobre a vida de outra pessoa; na autobiografia, o próprio biografado escreve sobre si",
+"A biografia não usa datas e a autobiografia usa apenas datas",
+"A biografia é escrita em versos e a autobiografia em quadrinhos"
+],
+"hint": "O prefixo 'auto-' indica algo feito pela própria pessoa.",
+"correct_answer": "Na biografia, alguém escreve sobre a vida de outra pessoa; na autobiografia, o próprio biografado escreve sobre si"
+},
+{
+"question": "Qual pessoa gramatical é utilizada na construção de uma biografia?",
+"options": [
+"Primeira pessoa (eu/nós)",
+"Segunda pessoa (tu/vós)",
+"Terceira pessoa (ele/ela/nome da pessoa)",
+"Nenhuma pessoa gramatical"
+],
+"hint": "Exemplo dado no livro: 'Ziraldo/Ele publicou seu primeiro livro [...]'.",
+"correct_answer": "Terceira pessoa (ele/ela/nome da pessoa)"
+},
+{
+"question": "Em que ordem os acontecimentos de uma biografia devem ser apresentados?",
+"options": [
+"Ordem alfabética",
+"Ordem cronológica",
+"Do menos importante para o mais importante",
+"Ordem aleatória"
+],
+"hint": "Começa pelo nascimento e segue a sequência do tempo.",
+"correct_answer": "Ordem cronológica"
+},
+{
+"question": "Quais exemplos de fontes primárias para pesquisar uma biografia são citados no livro?",
+"options": [
+"Apenas enciclopédias antigas",
+"Livros, revistas, textos da internet, diários, vídeos e entrevistas",
+"Somente relatos orais de vizinhos",
+"Exclusivamente certidões de nascimento"
+],
+"hint": "Aparecem na seção 'Planejando o texto' como meios de coletar informações.",
+"correct_answer": "Livros, revistas, textos da internet, diários, vídeos e entrevistas"
+},
+{
+"question": "Na revisão de uma biografia, em qual tempo verbal a maioria dos verbos deve estar flexionada?",
+"options": [
+"No futuro",
+"No presente",
+"No passado",
+"No imperativo"
+],
+"hint": "Refere-se a fatos que já aconteceram na vida do biografado.",
+"correct_answer": "No passado"
+},
+{
+"question": "O que é uma oração segundo a seção 'Compreendendo a língua'?",
+"options": [
+"Qualquer conjunto de palavras sem verbo",
+"Uma frase ou parte de uma frase que contém um verbo, formada por sujeito e predicado",
+"Apenas o nome do autor de um livro",
+"Um texto longo dividido em capítulos"
+],
+"hint": "Sujeito e predicado, juntos, formam essa unidade sintática.",
+"correct_answer": "Uma frase ou parte de uma frase que contém um verbo, formada por sujeito e predicado"
+},
+{
+"question": "Qual pergunta devemos fazer ao verbo para ajudar a identificar o sujeito de uma oração?",
+"options": [
+"Onde/Quando?",
+"Como/Por quê?",
+"Quem/Que?",
+"Quanto/Qual?"
+],
+"hint": "Por exemplo: 'Ziraldo nasceu em 1932' -> '_____ nasceu? Ziraldo'.",
+"correct_answer": "Quem/Que?"
+},
+{
+"question": "Na oração 'Os trabalhos de Ziraldo já foram traduzidos para diversos idiomas', qual é o sujeito?",
+"options": [
+"Ziraldo",
+"Os trabalhos de Ziraldo",
+"diversos idiomas",
+"já foram traduzidos"
+],
+"hint": "É o termo completo que concorda no plural com 'foram traduzidos'.",
+"correct_answer": "Os trabalhos de Ziraldo"
+},
+{
+"question": "Na oração 'Participarão de um concurso de contos os alunos do 4º ano', qual é o sujeito?",
+"options": [
+"um concurso de contos",
+"Participarão",
+"os alunos do 4º ano",
+"contos"
+],
+"hint": "Neste caso, o sujeito aparece depois do verbo 'Participarão'.",
+"correct_answer": "os alunos do 4º ano"
+},
+{
+"question": "Qual é o sujeito composto da oração 'Ruth Rocha e Ziraldo são meus escritores preferidos'?",
+"options": [
+"meus escritores preferidos",
+"Ruth Rocha e Ziraldo",
+"são",
+"escritores"
+],
+"hint": "São as duas personalidades sobre as quais se declara algo.",
+"correct_answer": "Ruth Rocha e Ziraldo"
+},
+{
+"question": "O que é o predicado de uma oração?",
+"options": [
+"Apenas o substantivo próprio da frase",
+"Aquilo que se fala a respeito do sujeito, contendo sempre um verbo",
+"A pontuação final do parágrafo",
+"O título da biografia"
+],
+"hint": "Concorda diretamente com o sujeito e traz a informação declarada sobre ele.",
+"correct_answer": "Aquilo que se fala a respeito do sujeito, contendo sempre um verbo"
+},
+{
+"question": "Na oração 'Ziraldo escreveu livros importantes para a literatura infantojuvenil', qual é o predicado?",
+"options": [
+"Ziraldo",
+"livros importantes",
+"escreveu livros importantes para a literatura infantojuvenil",
+"para a literatura infantojuvenil"
+],
+"hint": "Inclui o verbo 'escreveu' e tudo o que se declara sobre Ziraldo.",
+"correct_answer": "escreveu livros importantes para a literatura infantojuvenil"
+},
+{
+"question": "Na oração 'Minha infância foi muito alegre', qual é o sujeito e qual é o predicado?",
+"options": [
+"Sujeito: Minha infância / Predicado: foi muito alegre",
+"Sujeito: foi muito alegre / Predicado: Minha infância",
+"Sujeito: alegre / Predicado: Minha infância foi",
+"Sujeito: Eu / Predicado: Minha infância foi muito alegre"
+],
+"hint": "Pergunte ao verbo: 'O que foi muito alegre?'.",
+"correct_answer": "Sujeito: Minha infância / Predicado: foi muito alegre"
+},
+{
+"question": "Quem são os autores dos livros O menino do dedo verde e O pequeno príncipe, mostrados na página 122?",
+"options": [
+"Maurice Druon e Antoine de Saint-Exupéry",
+"Ziraldo e Pedro Bandeira",
+"Ruth Rocha e Ana Maria Machado",
+"Monteiro Lobato e Cecília Meireles"
+],
+"hint": "São dois autores franceses cujas obras aparecem na atividade de criação de orações.",
+"correct_answer": "Maurice Druon e Antoine de Saint-Exupéry"
+},
+{
+"question": "O que são autorretratos na pintura, conforme a seção 'De olho na imagem'?",
+"options": [
+"Fotografias tiradas por jornalistas",
+"Obras em que os pintores representam a si mesmos",
+"Paisagens de cidades históricas",
+"Ilustrações de capas de livros infantis"
+],
+"hint": "Correspondem na pintura ao que a autobiografia é na literatura.",
+"correct_answer": "Obras em que os pintores representam a si mesmos"
+},
+{
+"question": "Qual obra de Frida Kahlo (1943) é apresentada no capítulo?",
+"options": [
+"Autorretrato com chapéu de palha",
+"Autorretrato com macacos",
+"A turma do Pererê",
+"Poemas de Israel"
+],
+"hint": "É um óleo sobre tela de 81,5 x 63 cm onde a artista aparece cercada por primatas.",
+"correct_answer": "Autorretrato com macacos"
+},
+{
+"question": "Onde está localizado o quadro Autorretrato com chapéu de palha (1887), de Vincent van Gogh?",
+"options": [
+"No Museu do Louvre, em Paris",
+"No Museu Van Gogh, em Amsterdã",
+"No MASP, em São Paulo",
+"Em acervo particular no México"
+],
+"hint": "O museu leva o sobrenome do próprio pintor holandês.",
+"correct_answer": "No Museu Van Gogh, em Amsterdã"
+},
+{
+"question": "Segundo o Minidicionário do capítulo, o que significa a palavra 'demandar'?",
+"options": [
+"Ser sem falhas, perfeito",
+"Necessitar ou precisar de algo",
+"Fazer uma listagem classificada",
+"Imprimir exemplares de um livro"
+],
+"hint": "Exemplo do livro: 'Conquistar o prêmio, demanda esforço.'",
+"correct_answer": "Necessitar ou precisar de algo"
+},
+{
+"question": "Qual é o significado de 'impecável' no Minidicionário?",
+"options": [
+"Simples, comum",
+"Sem falhas, perfeito",
+"Exatamente no sentido genuíno",
+"Serviço de alimentação em festas"
+],
+"hint": "Indica algo que não possui defeitos.",
+"correct_answer": "Sem falhas, perfeito"
+},
+{
+"question": "De acordo com o Minidicionário, o que significa 'literalmente'?",
+"options": [
+"De forma exagerada e cômica",
+"Exatamente; termo usado para indicar que o que está sendo dito considera o significado genuíno das palavras empregadas",
+"De maneira simples e comum",
+"Em ordem cronológica"
+],
+"hint": "Refere-se ao sentido exato e genuíno das palavras.",
+"correct_answer": "Exatamente; termo usado para indicar que o que está sendo dito considera o significado genuíno das palavras empregadas"
+},
+{
+"question": "Qual palavra do Minidicionário tem o significado de 'o mesmo que simples, comum'?",
+"options": [
+"Ranking",
+"Buffet",
+"Mero",
+"Tiragem"
+],
+"hint": "É um adjetivo de quatro letras.",
+"correct_answer": "Mero"
+},
+{
+"question": "Como o Minidicionário define a palavra 'ranking'?",
+"options": [
+"Listagem de qualquer item acompanhada de uma classificação (do maior para o menor, do primeiro para o último etc.)",
+"Número de exemplares impressos de uma só vez",
+"Espaço em que se realizam festas e comemorações",
+"Relato da vida de uma pessoa importante"
+],
+"hint": "Envolve ordenar itens de acordo com uma classificação.",
+"correct_answer": "Listagem de qualquer item acompanhada de uma classificação (do maior para o menor, do primeiro para o último etc.)"
+},
+{
+"question": "O que significa 'tiragem' segundo o Minidicionário do capítulo?",
+"options": [
+"Nome dado à operação de impressão ou ao número de exemplares (de livro, jornal, revista etc.) impressos de uma só vez",
+"A tradução de um livro para outro idioma",
+"A ilustração da capa de uma revista",
+"A revisão final de um texto escolar"
+],
+"hint": "Relaciona-se à quantidade de exemplares produzidos na gráfica de uma vez.",
+"correct_answer": "Nome dado à operação de impressão ou ao número de exemplares (de livro, jornal, revista etc.) impressos de uma só vez"
+},
+{
+"question": "Quais são os dois sentidos apresentados para 'buffet' no Minidicionário?",
+"options": [
+"Espaço em que se realizam festas e comemorações; serviço de alimentação servido nesses espaços",
+"Capa de livro infantil; estatueta de premiação literária",
+"Conjunto de verbos de uma oração; sujeito composto",
+"Pintura a óleo sobre tela; desenho de caricatura"
+],
+"hint": "Refere-se tanto ao local de eventos quanto à comida servida neles.",
+"correct_answer": "Espaço em que se realizam festas e comemorações; serviço de alimentação servido nesses espaços"
+}
+],
+"cartas": [
+{
+"f": "O que é o Prêmio Jabuti?",
+"v": "É a mais importante e tradicional premiação literária do Brasil, organizada pela Câmara Brasileira do Livro desde 1959 e considerada o Oscar da Literatura."
+},
+{
+"f": "Ana Maria Machado",
+"v": "Escritora nascida no Rio de Janeiro em 1941, ganhou o Prêmio Jabuti três vezes e escreveu Bisa Bia, Bisa Bel."
+},
+{
+"f": "Cecília Meireles",
+"v": "Escritora nascida no Rio de Janeiro (1901-1964), ganhou o Prêmio Jabuti de tradução por Poemas de Israel e escreveu Ou isto ou aquilo."
+},
+{
+"f": "Pedro Bandeira",
+"v": "Escritor nascido em São Paulo em 1942, vencedor do Prêmio Jabuti e autor de O fantástico mistério de Feiurinha."
+},
+{
+"f": "Ziraldo Alves Pinto",
+"v": "Artista mineiro de Caratinga (1932-2024), foi pintor, cartazista, jornalista, teatrólogo, chargista, caricaturista e escritor."
+},
+{
+"f": "A turma do Pererê",
+"v": "Primeira revista em quadrinhos brasileira feita por um só autor, lançada por Ziraldo nos anos 1960."
+},
+{
+"f": "Flicts (1969)",
+"v": "Primeiro livro infantil publicado por Ziraldo, que conquistou fãs em todo o mundo."
+},
+{
+"f": "O Menino Maluquinho (1980)",
+"v": "Fenômeno editorial criado por Ziraldo, adaptado para teatro, quadrinhos, ópera infantil, videogame, internet e cinema."
+},
+{
+"f": "Cartazista",
+"v": "Profissional que projeta ou desenha cartazes."
+},
+{
+"f": "Chargista",
+"v": "Artista que faz desenhos para representar algum acontecimento."
+},
+{
+"f": "Caricaturista",
+"v": "Artista que faz desenhos de personagens com características exageradas."
+},
+{
+"f": "Teatrólogo",
+"v": "Profissional que escreve peças e roteiros."
+},
+{
+"f": "Ruth Rocha",
+"v": "Escritora paulistana nascida em 2 de março de 1931, autora de mais de 130 títulos, incluindo Marcelo, marmelo, martelo."
+},
+{
+"f": "Palavras, muitas palavras (1976)",
+"v": "Primeiro livro publicado por Ruth Rocha, após estrear na revista infantil Recreio em 1969."
+},
+{
+"f": "Biografia",
+"v": "Texto escrito em terceira pessoa que relata fatos e fases importantes da vida de outra pessoa em ordem cronológica, com base em pesquisas."
+},
+{
+"f": "Autobiografia",
+"v": "Texto escrito em primeira pessoa no qual o próprio autor relata os fatos de sua própria vida."
+},
+{
+"f": "Fontes primárias de pesquisa",
+"v": "Materiais usados para pesquisar uma biografia, como livros, revistas, textos da internet, diários, vídeos e entrevistas."
+},
+{
+"f": "Oração",
+"v": "Frase ou parte de uma frase que sempre contém um verbo, formada por sujeito e predicado juntos."
+},
+{
+"f": "Sujeito",
+"v": "Termo da oração sobre o qual se fala ou declara algo; concorda com o verbo em pessoa e número e responde à pergunta 'Quem/Que?' feita ao verbo."
+},
+{
+"f": "Predicado",
+"v": "Aquilo que se fala a respeito do sujeito na oração; contém obrigatoriamente um verbo que concorda com o sujeito."
+},
+{
+"f": "Autorretrato na pintura",
+"v": "Obra artística em que o pintor representa a si mesmo."
+},
+{
+"f": "Autorretrato com macacos (1943)",
+"v": "Pintura a óleo sobre tela da artista Frida Kahlo."
+},
+{
+"f": "Autorretrato com chapéu de palha (1887)",
+"v": "Pintura a óleo sobre algodão de Vincent van Gogh, localizada no Museu Van Gogh, em Amsterdã."
+},
+{
+"f": "Buffet",
+"v": "Espaço em que se realizam festas e comemorações; serviço de alimentação servido nesses espaços."
+},
+{
+"f": "Demandar",
+"v": "Necessitar ou precisar de algo."
+},
+{
+"f": "Impecável",
+"v": "Sem falhas, perfeito."
+},
+{
+"f": "Literalmente",
+"v": "Exatamente; termo usado para indicar que o que está sendo dito considera o significado genuíno das palavras empregadas."
+},
+{
+"f": "Mero",
+"v": "O mesmo que simples, comum."
+},
+{
+"f": "Ranking",
+"v": "Listagem de qualquer item acompanhada de uma classificação (do maior para o menor, do primeiro para o último etc.)."
+},
+{
+"f": "Tiragem",
+"v": "Nome dado à operação de impressão ou ao número de exemplares (de livro, jornal, revista etc.) impressos de uma só vez."
+}
+],
+"faq": [
+{
+"p": "O que é o Prêmio Jabuti e desde quando ele existe?",
+"r": "O Prêmio Jabuti é a mais importante e tradicional premiação literária do Brasil, considerada o Oscar da Literatura. É organizado pela Câmara Brasileira do Livro desde 1959 e entrega uma estatueta aos vencedores."
+},
+{
+"p": "Quais escritores ganhadores do Prêmio Jabuti são apresentados na abertura do capítulo?",
+"r": "São apresentados três escritores da literatura infantojuvenil brasileira: Ana Maria Machado (autora de Bisa Bia, Bisa Bel), Cecília Meireles (autora de Ou isto ou aquilo e premiada pela tradução de Poemas de Israel) e Pedro Bandeira (autor de O fantástico mistério de Feiurinha)."
+},
+{
+"p": "Quem foi Ziraldo e quais profissões ele exerceu?",
+"r": "Ziraldo Alves Pinto (1932-2024) foi um artista nascido em Caratinga, Minas Gerais. Além de pintor e escritor, atuou como cartazista, jornalista, teatrólogo, chargista e caricaturista."
+},
+{
+"p": "Qual é a diferença entre chargista e caricaturista segundo o livro?",
+"r": "O chargista faz desenhos para representar algum acontecimento, enquanto o caricaturista faz desenhos de personagens com características exageradas."
+},
+{
+"p": "Quais foram os principais marcos da carreira de Ziraldo?",
+"r": "Ele começou nos anos 1950 em jornais e revistas, alcançou a fama nos anos 1960 com A turma do Pererê, publicou seu primeiro livro infantil (Flicts) em 1969, lançou O Menino Maluquinho em 1980 e ilustrou o primeiro livro infantil brasileiro com versão integral on-line."
+},
+{
+"p": "Como foi a infância de Ruth Rocha?",
+"r": "Nascida em São Paulo em 2 de março de 1931, Ruth Rocha teve uma infância muito alegre e repleta de livros e gibis no bairro de Vila Mariana, onde passava por muitas chácaras a caminho do Colégio Bandeirantes."
+},
+{
+"p": "Quem são os familiares mencionados por Ruth Rocha em sua autobiografia?",
+"r": "Ela cita seus pais (Esther e Álvaro), seus quatro irmãos (Eliana, Alexandre, Álvaro e Rilda), sua filha (Mariana), seus dois netos (Pedro e Miguel) e muitos sobrinhos."
+},
+{
+"p": "Como começou a carreira literária de Ruth Rocha?",
+"r": "Suas primeiras histórias foram publicadas a partir de 1969 na revista infantil Recreio, da Editora Abril, que ela ajudou a criar. Seu primeiro livro, Palavras, muitas palavras, foi publicado em 1976."
+},
+{
+"p": "Qual é o objetivo de uma biografia e como ela é escrita?",
+"r": "O objetivo da biografia é relatar fatos e fases importantes da vida de uma pessoa em ordem cronológica. Ela é escrita em terceira pessoa, com verbos geralmente no passado, a partir de pesquisas sobre a vida do biografado."
+},
+{
+"p": "Qual é a diferença fundamental entre biografia e autobiografia?",
+"r": "Na biografia, alguém pesquisa e escreve sobre a vida de outra pessoa (usando a terceira pessoa); na autobiografia, é o próprio biografado que escreve sobre a própria vida (usando a primeira pessoa)."
+},
+{
+"p": "Quais informações devem constar em uma ficha biográfica?",
+"r": "Nome completo, data e local de nascimento, nomes dos familiares/parentes, lugares onde viveu, prêmios, conquistas, contribuições e, se aplicável, data de falecimento e idade."
+},
+{
+"p": "O que são fontes primárias na pesquisa de uma biografia?",
+"r": "São fontes diretas utilizadas para coletar dados sobre o biografado, incluindo livros, revistas, textos da internet, diários, vídeos e entrevistas."
+},
+{
+"p": "O que é uma oração?",
+"r": "É uma frase ou parte de uma frase que sempre contém um verbo, sendo formada pela união de sujeito e predicado."
+},
+{
+"p": "O que é o sujeito de uma oração e como identificá-lo?",
+"r": "O sujeito é o termo sobre o qual se fala ou declara alguma coisa. Para identificá-lo, localiza-se o verbo e pergunta-se 'Quem?' ou 'Que?' antes do verbo; a resposta concorda com ele em pessoa e número."
+},
+{
+"p": "O sujeito sempre aparece antes do verbo?",
+"r": "Ele costuma aparecer antes do verbo, mas também pode vir depois, como na frase 'Participarão de um concurso de contos os alunos do 4º ano', em que o sujeito é 'os alunos do 4º ano'."
+},
+{
+"p": "O que é o predicado de uma oração?",
+"r": "O predicado é tudo aquilo que se fala a respeito do sujeito e contém obrigatoriamente um verbo que concorda diretamente com ele."
+},
+{
+"p": "O que é um autorretrato na pintura?",
+"r": "É uma obra em que o pintor representa a si mesmo, expressando suas características e personalidade por meio de cores, formas e elementos."
+},
+{
+"p": "Quais autorretratos famosos são apresentados no capítulo?",
+"r": "São apresentados Autorretrato com macacos (1943), de Frida Kahlo, e Autorretrato com chapéu de palha (1887), de Vincent van Gogh."
+},
+{
+"p": "O que significam as palavras 'demandar', 'impecável' e 'mero' no Minidicionário?",
+"r": "'Demandar' significa necessitar ou precisar de algo; 'impecável' significa sem falhas, perfeito; e 'mero' significa o mesmo que simples, comum."
+},
+{
+"p": "O que significam 'buffet', 'literalmente', 'ranking' e 'tiragem' no Minidicionário?",
+"r": "'Buffet' é o espaço de festas ou o serviço de alimentação nele servido; 'literalmente' significa exatamente no sentido genuíno das palavras; 'ranking' é uma listagem acompanhada de classificação; e 'tiragem' é a operação de impressão ou o número de exemplares impressos de uma só vez."
+}
+]
+}

@@ -1,0 +1,558 @@
+{
+  "title": "Língua Portuguesa - Capítulo 15",
+  "type": "quiz",
+  "resumo": [
+    {
+      "titulo": "Tema do capítulo",
+      "texto": "O Capítulo 15, “Hoje é dia de festa!”, estuda o gênero depoimento, do campo de atuação da vida cotidiana. O ponto de partida são textos sobre festas de aniversário."
+    },
+    {
+      "titulo": "O que é um depoimento",
+      "texto": "Depoimentos são declarações feitas publicamente sobre algo ou alguém. Existem depoimentos sobre produtos e serviços e também sobre pessoas."
+    },
+    {
+      "titulo": "Características do gênero",
+      "texto": "Os depoimentos são geralmente escritos em primeira pessoa (eu/nós), pois quem escreve fala de suas próprias vivências. O tempo verbal predominante é o passado."
+    },
+    {
+      "titulo": "Depoimentos positivos",
+      "texto": "Os depoimentos 1 e 2 elogiam serviços de festas. O primeiro agradece o atendimento da Toca do Leão (São Paulo). O segundo agradece à Rodas da Diversão (Brasília) pelo ônibus com video games Xbox, Wii e PlayStation."
+    },
+    {
+      "titulo": "Depoimento negativo",
+      "texto": "O depoimento 3, “Do sonho ao pesadelo”, foi publicado no Reclame Aqui e critica um buffet. Havia 60 convidados e todos reclamaram da comida. Os salgadinhos estavam congelados por dentro e foram fritos em óleo velho e sujo, e o ambiente tinha cheiro desagradável. Os pontos positivos foram a recepcionista educada e o fotógrafo prestativo."
+    },
+    {
+      "titulo": "Objetivo dos depoimentos",
+      "texto": "Os depoimentos servem para expressar opiniões, positivas ou negativas, sobre os serviços prestados. Os positivos podem ajudar as empresas a conseguir novos clientes. Eles relatam situações já vividas e informam outras pessoas sobre o que aconteceu em determinado local, em certo momento."
+    },
+    {
+      "titulo": "Vocabulário e sentidos",
+      "texto": "Ser prestativo é estar sempre pronto a ajudar. Memoráveis pode ser trocado por inesquecíveis, e cordial por palavras de sentido próximo, como amável. A expressão “não caia nessa ilusão” equivale a “não se engane com essa ilusão”. Em “Nós já fechamos para o ano que vem”, fechar tem o sentido de reservar ou contratar a data."
+    },
+    {
+      "titulo": "Palavras terminadas em -am e -ão",
+      "texto": "Usa-se -am para verbos no passado (proporcionaram) e -ão para verbos no futuro (proporcionarão). Há outras palavras com essas terminações, como “eles cantam” (presente) e “porão” (substantivo). Nesses casos, é preciso atentar à pronúncia: -am é menos forte e -ão é mais forte."
+    },
+    {
+      "titulo": "Concordância verbal",
+      "texto": "O verbo concorda em número e pessoa com o substantivo ou o pronome pessoal a que se refere. Exemplos: Paula e Caio/Eles compraram; Paula e eu/Nós compramos; Eu comprei. Singular pede verbo no singular e plural pede verbo no plural."
+    },
+    {
+      "titulo": "Produção do depoimento",
+      "texto": "O aluno escreve um depoimento individual sobre uma experiência vivida na escola ou sobre alguém da comunidade escolar, para tornar pública sua opinião. Escreve em primeira pessoa e com verbos no passado, revisa o texto e assina ao final. Depois faz o texto circular em um mural da escola ou em blogs e sites, com a ajuda do professor."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Qual é o título do Capítulo 15?",
+      "options": ["Do sonho ao pesadelo", "Hoje é dia de festa!", "Registros de aniversário", "Palavras terminadas em -am e -ão"],
+      "hint": "O título lembra uma comemoração.",
+      "correct_answer": "Hoje é dia de festa!"
+    },
+    {
+      "question": "Segundo o capítulo, os depoimentos são:",
+      "options": ["declarações feitas publicamente sobre algo ou alguém", "textos escritos apenas em segredo", "contos de fadas sobre festas", "listas de compras para eventos"],
+      "hint": "Lembre a definição do gênero.",
+      "correct_answer": "declarações feitas publicamente sobre algo ou alguém"
+    },
+    {
+      "question": "Os depoimentos lidos foram escritos pelos clientes para:",
+      "options": ["solicitar a resolução de problemas ocorridos durante os aniversários", "informar como outros clientes podem contatar as empresas de festas", "expressar opiniões sobre os serviços prestados pelas empresas de festas", "vender produtos para as empresas"],
+      "hint": "Os clientes falam do que acharam do serviço.",
+      "correct_answer": "expressar opiniões sobre os serviços prestados pelas empresas de festas"
+    },
+    {
+      "question": "Qual empresa é elogiada no depoimento 1?",
+      "options": ["Rodas da Diversão", "Reclame Aqui", "Toca do Leão", "Garfield Buffet"],
+      "hint": "A empresa fica em São Paulo.",
+      "correct_answer": "Toca do Leão"
+    },
+    {
+      "question": "De quem foi a festa de aniversário comemorada no depoimento 1?",
+      "options": ["Andréia", "Rafaela", "Matheus", "Alice"],
+      "hint": "É a filha de quem escreveu.",
+      "correct_answer": "Rafaela"
+    },
+    {
+      "question": "No depoimento 1, quantos anos a família já havia comemorado o aniversário da Rafaela na empresa?",
+      "options": ["O primeiro ano", "O segundo ano", "O terceiro ano", "O quinto ano"],
+      "hint": "O texto diz “Foi o terceiro ano...”.",
+      "correct_answer": "O terceiro ano"
+    },
+    {
+      "question": "O que a mãe de Rafaela agradece no depoimento 1?",
+      "options": ["O ônibus com video games", "O excelente atendimento pré e pós-venda", "A comida congelada", "O preço baixo"],
+      "hint": "Ela elogia as atendentes, os funcionários e os monitores.",
+      "correct_answer": "O excelente atendimento pré e pós-venda"
+    },
+    {
+      "question": "De qual cidade é a empresa Rodas da Diversão, citada no depoimento 2?",
+      "options": ["São Paulo", "Rio de Janeiro", "Brasília", "Salvador"],
+      "hint": "Veja a referência abaixo do depoimento 2.",
+      "correct_answer": "Brasília"
+    },
+    {
+      "question": "O que mais agradou aos anfitriões e convidados no depoimento 2?",
+      "options": ["O ônibus com video games Xbox, Wii e PlayStation", "A comida variada", "O fotógrafo", "O bolo gigante"],
+      "hint": "Eles e os amigos adoraram o ônibus.",
+      "correct_answer": "O ônibus com video games Xbox, Wii e PlayStation"
+    },
+    {
+      "question": "De acordo com o depoimento 2, estava sendo comemorado o aniversário de:",
+      "options": ["apenas uma pessoa", "mais de uma pessoa", "um adulto", "um animal de estimação"],
+      "hint": "O texto fala em “meus filhos” e “deles”.",
+      "correct_answer": "mais de uma pessoa"
+    },
+    {
+      "question": "Qual é o título do depoimento 3?",
+      "options": ["Festa decepcionante", "Do sonho ao pesadelo", "Obrigado pelo tratamento cordial", "Um aniversário memorável"],
+      "hint": "O título sugere uma mudança de algo bom para algo ruim.",
+      "correct_answer": "Do sonho ao pesadelo"
+    },
+    {
+      "question": "Em qual site foi publicado o depoimento 3?",
+      "options": ["Toca do Leão", "Rodas da Diversão", "Reclame Aqui", "Garfield.com"],
+      "hint": "O nome do site fala de reclamação.",
+      "correct_answer": "Reclame Aqui"
+    },
+    {
+      "question": "Quantos convidados foram à festa descrita no depoimento 3?",
+      "options": ["20", "40", "60", "100"],
+      "hint": "O autor escreve “foram 60 convidados”.",
+      "correct_answer": "60"
+    },
+    {
+      "question": "Quais foram os pontos positivos destacados no depoimento 3?",
+      "options": ["A comida e a música", "A recepcionista educada e o fotógrafo prestativo", "Os salgadinhos e os assados", "O ambiente e o cheiro"],
+      "hint": "São duas pessoas que trabalhavam no local.",
+      "correct_answer": "A recepcionista educada e o fotógrafo prestativo"
+    },
+    {
+      "question": "A principal insatisfação do autor do depoimento 3 foi:",
+      "options": ["a música da festa", "a comida, que não estava boa e não atendia ao combinado", "o atraso dos convidados", "o preço do contrato"],
+      "hint": "Ele escreve em letras maiúsculas que todos reclamaram dela.",
+      "correct_answer": "a comida, que não estava boa e não atendia ao combinado"
+    },
+    {
+      "question": "Segundo o depoimento 3, como estavam os salgadinhos prometidos?",
+      "options": ["Queimados", "Congelados por dentro", "Sem recheio", "Muito salgados"],
+      "hint": "Coxinhas, risoles e bolinhos de queijo.",
+      "correct_answer": "Congelados por dentro"
+    },
+    {
+      "question": "Em que os salgadinhos foram fritos, segundo o depoimento 3?",
+      "options": ["Óleo novo", "Manteiga", "Óleo velho e sujo", "Azeite"],
+      "hint": "Isso causou o cheiro desagradável.",
+      "correct_answer": "Óleo velho e sujo"
+    },
+    {
+      "question": "O que ficou com cheiro muito desagradável no depoimento 3?",
+      "options": ["O bolo", "Todo o ambiente", "O fotógrafo", "A recepção"],
+      "hint": "O autor diz “Todo o ...”.",
+      "correct_answer": "Todo o ambiente"
+    },
+    {
+      "question": "O que NÃO foi servido, como havia sido combinado, na festa do depoimento 3?",
+      "options": ["Assados", "Refrigerantes", "Bolo", "Doces"],
+      "hint": "Está escrito em letras maiúsculas.",
+      "correct_answer": "Assados"
+    },
+    {
+      "question": "Em que tempo verbal estão os verbos “comemoramos”, “proporcionaram” e “comemorei”?",
+      "options": ["Presente", "Futuro", "Passado", "Nenhum tempo"],
+      "hint": "As ações já aconteceram.",
+      "correct_answer": "Passado"
+    },
+    {
+      "question": "Por que o passado é predominante nos depoimentos?",
+      "options": ["Porque os autores contam situações já vividas", "Porque o futuro é proibido no gênero", "Porque são textos sobre planos", "Porque os verbos não têm tempo"],
+      "hint": "Os autores relatam o que aconteceu.",
+      "correct_answer": "Porque os autores contam situações já vividas"
+    },
+    {
+      "question": "Em “(eu) comemorei” e “(nós) comemoramos”, qual é a pessoa do discurso?",
+      "options": ["Primeira pessoa", "Segunda pessoa", "Terceira pessoa", "Nenhuma delas"],
+      "hint": "Eu e nós.",
+      "correct_answer": "Primeira pessoa"
+    },
+    {
+      "question": "Por que a maioria dos verbos dos depoimentos fica na primeira pessoa?",
+      "options": ["Porque o autor narra fatos que ele mesmo viveu", "Porque é uma regra da gramática para todos os textos", "Porque o autor fala de outra pessoa", "Porque os textos são cartas"],
+      "hint": "Quem escreve participou do fato.",
+      "correct_answer": "Porque o autor narra fatos que ele mesmo viveu"
+    },
+    {
+      "question": "Qual afirmativa sobre os depoimentos é VERDADEIRA?",
+      "options": ["Foi usada uma linguagem muito formal", "Depoimentos positivos podem ajudar as empresas a conseguir novos clientes", "Só podem ser escritos sobre pessoas", "Nunca trazem opiniões negativas"],
+      "hint": "Pense nos efeitos de um elogio público.",
+      "correct_answer": "Depoimentos positivos podem ajudar as empresas a conseguir novos clientes"
+    },
+    {
+      "question": "Qual afirmativa sobre os depoimentos é FALSA?",
+      "options": ["São escritos geralmente em primeira pessoa", "Podem trazer opiniões negativas ou positivas", "São feitos apenas quando se quer elogiar um evento", "Predomina o tempo passado"],
+      "hint": "O depoimento 3 é uma reclamação.",
+      "correct_answer": "São feitos apenas quando se quer elogiar um evento"
+    },
+    {
+      "question": "Ser “prestativo” é o mesmo que:",
+      "options": ["ser inesquecível para alguém", "realizar um atendimento ruim", "estar sempre pronto a ajudar", "fechar uma festa"],
+      "hint": "Está relacionado ao atendimento elogiado.",
+      "correct_answer": "estar sempre pronto a ajudar"
+    },
+    {
+      "question": "No depoimento 1, em “Nós já fechamos para o ano que vem novamente”, o verbo fechar tem o sentido de:",
+      "options": ["trancar uma porta", "reservar/contratar a festa para o ano seguinte", "terminar uma conversa", "desligar um aparelho"],
+      "hint": "A família já garantiu a festa do próximo ano.",
+      "correct_answer": "reservar/contratar a festa para o ano seguinte"
+    },
+    {
+      "question": "Qual palavra pode substituir “memoráveis” em “memoráveis momentos de diversão e alegria”?",
+      "options": ["Inesquecíveis", "Ruins", "Curtos", "Pequenos"],
+      "hint": "O capítulo usa essa palavra em outro exercício.",
+      "correct_answer": "Inesquecíveis"
+    },
+    {
+      "question": "Qual palavra é sinônimo de “cordial” em “tratamento cordial e atencioso”?",
+      "options": ["Grosseiro", "Amável", "Frio", "Demorado"],
+      "hint": "Tratamento educado e gentil.",
+      "correct_answer": "Amável"
+    },
+    {
+      "question": "No depoimento 3, a expressão “não caia nessa ilusão” poderia ser substituída por:",
+      "options": ["não jogue fora essa ilusão", "não se engane com essa ilusão", "não fique esperando por essa ilusão", "não durma nessa ilusão"],
+      "hint": "Significa evitar ser enganado.",
+      "correct_answer": "não se engane com essa ilusão"
+    },
+    {
+      "question": "Qual motivo o autor do depoimento 3 destaca para fazê-lo?",
+      "options": ["Receber dinheiro de volta", "Descrever tudo para que o leitor não caia na ilusão", "Elogiar o fotógrafo", "Convidar mais pessoas"],
+      "hint": "Está na frase “Vou descrever tudo para que você...”.",
+      "correct_answer": "Descrever tudo para que o leitor não caia na ilusão"
+    },
+    {
+      "question": "O começo “Do sonho ao pesadelo” transmite a ideia de que o depoimento 3 será:",
+      "options": ["positivo como os outros", "negativo, pois indica que algo bom virou ruim", "uma receita de bolo", "uma poesia"],
+      "hint": "Pesadelo não é algo agradável.",
+      "correct_answer": "negativo, pois indica que algo bom virou ruim"
+    },
+    {
+      "question": "Na tirinha do Garfield, a expressão facial do gato no primeiro quadrinho demonstra que ele está:",
+      "options": ["alegre com o bolo de aniversário", "apreensivo com a fala de Jon", "muito bravo com Jon e o cão Odie", "dormindo"],
+      "hint": "Garfield desconfia do que Jon vai dizer.",
+      "correct_answer": "apreensivo com a fala de Jon"
+    },
+    {
+      "question": "Na tirinha, o que a vela enorme revela sobre Garfield?",
+      "options": ["Que ele não gosta de velas", "Que Jon e Odie fizeram uma piada com a idade do gato", "Que o bolo era pequeno demais", "Que a festa era de Odie"],
+      "hint": "Uma única vela “representa a tua idade”.",
+      "correct_answer": "Que Jon e Odie fizeram uma piada com a idade do gato"
+    },
+    {
+      "question": "Quem pintou “Aniversário da avó”, de 1915?",
+      "options": ["Um artista brasileiro", "Philip Leslie Hale, artista estadunidense", "O autor da tirinha Garfield", "Um fotógrafo anônimo"],
+      "hint": "O nome do artista está na legenda da obra.",
+      "correct_answer": "Philip Leslie Hale, artista estadunidense"
+    },
+    {
+      "question": "Na etapa de planejamento do depoimento, “Para quem?” é respondido com:",
+      "options": ["Apenas o professor", "Toda a comunidade escolar", "Somente a família", "Os clientes de uma empresa"],
+      "hint": "Veja a tabela de planejamento.",
+      "correct_answer": "Toda a comunidade escolar"
+    },
+    {
+      "question": "Usa-se a terminação -am para verbos:",
+      "options": ["no futuro", "no passado", "somente no singular", "em nenhum tempo"],
+      "hint": "Exemplo: proporcionaram.",
+      "correct_answer": "no passado"
+    },
+    {
+      "question": "Usa-se a terminação -ão para verbos:",
+      "options": ["no passado", "no presente", "no futuro", "no imperativo"],
+      "hint": "Exemplo: proporcionarão.",
+      "correct_answer": "no futuro"
+    },
+    {
+      "question": "Qual dupla de verbos indica corretamente passado e futuro?",
+      "options": ["proporcionarão (passado) / proporcionaram (futuro)", "proporcionaram (passado) / proporcionarão (futuro)", "proporcionam (passado) / proporcionaram (futuro)", "proporcionarão (passado) / proporcionarão (futuro)"],
+      "hint": "-am passado; -ão futuro.",
+      "correct_answer": "proporcionaram (passado) / proporcionarão (futuro)"
+    },
+    {
+      "question": "Em “eles cantam”, o verbo está em qual tempo?",
+      "options": ["Passado", "Presente", "Futuro", "Futuro do pretérito"],
+      "hint": "O capítulo cita este exemplo como exceção.",
+      "correct_answer": "Presente"
+    },
+    {
+      "question": "Em “limpei o porão”, a palavra “porão” é:",
+      "options": ["um verbo no futuro", "um verbo no passado", "um substantivo que nomeia um cômodo", "um pronome"],
+      "hint": "Não indica ação, e sim um lugar.",
+      "correct_answer": "um substantivo que nomeia um cômodo"
+    },
+    {
+      "question": "Quando há dúvida na escrita de palavras com -am e -ão, o capítulo orienta a:",
+      "options": ["avaliar a pronúncia e o tempo verbal que se quer indicar", "usar sempre -ão", "usar sempre -am", "copiar de um colega"],
+      "hint": "Há duas coisas a observar: o som e o tempo.",
+      "correct_answer": "avaliar a pronúncia e o tempo verbal que se quer indicar"
+    },
+    {
+      "question": "Sobre a pronúncia, qual afirmação está correta?",
+      "options": ["-am e -ão têm exatamente o mesmo som", "-am é menos forte e -ão é mais forte", "-am é mais forte e -ão é menos forte", "Nenhuma é pronunciada"],
+      "hint": "Compare a força do som.",
+      "correct_answer": "-am é menos forte e -ão é mais forte"
+    },
+    {
+      "question": "Segundo o capítulo, “Eles lavariam” indica:",
+      "options": ["passado", "presente", "um futuro que poderia acontecer", "um futuro certo"],
+      "hint": "É uma possibilidade.",
+      "correct_answer": "um futuro que poderia acontecer"
+    },
+    {
+      "question": "Em “Eles estão” e “Eles lavarão”, os tempos são, respectivamente:",
+      "options": ["passado e presente", "presente e futuro", "futuro e passado", "presente e passado"],
+      "hint": "-ão em lavarão indica futuro.",
+      "correct_answer": "presente e futuro"
+    },
+    {
+      "question": "Segundo o capítulo, o verbo concorda em número e pessoa com:",
+      "options": ["o título do texto", "o substantivo ou o pronome pessoal a que se refere", "o último verbo da frase", "o sinal de pontuação"],
+      "hint": "O verbo acompanha quem pratica a ação.",
+      "correct_answer": "o substantivo ou o pronome pessoal a que se refere"
+    },
+    {
+      "question": "No trecho “Os diversos tipos de salgadinhos prometidos ESTAVAM CONGELADOS”, o verbo “estavam” se refere a:",
+      "options": ["salgadinhos", "o contrato", "a recepcionista", "o fotógrafo"],
+      "hint": "Quem estava congelado?",
+      "correct_answer": "salgadinhos"
+    },
+    {
+      "question": "No trecho “Todo o ambiente ficou com cheiro muito desagradável”, o verbo “ficou” se refere a:",
+      "options": ["salgadinhos", "o contrato", "Todo o ambiente", "óleo velho"],
+      "hint": "O verbo está no singular.",
+      "correct_answer": "Todo o ambiente"
+    },
+    {
+      "question": "Com qual pronome pessoal se relaciona o verbo “fechamos”?",
+      "options": ["eu", "ele", "nós", "eles"],
+      "hint": "Terminação -mos.",
+      "correct_answer": "nós"
+    },
+    {
+      "question": "Qual verbo completa corretamente: “Sábado passado, as crianças ______ muito a festa de Alice.”?",
+      "options": ["aproveitarão", "aproveitaram", "aproveito", "aproveitará"],
+      "hint": "“Sábado passado” indica passado.",
+      "correct_answer": "aproveitaram"
+    },
+    {
+      "question": "Qual verbo completa corretamente: “Pedro e seu irmão ______ video game no aniversário do Matheus amanhã.”?",
+      "options": ["jogaram", "jogarão", "jogou", "jogava"],
+      "hint": "A palavra “amanhã” indica futuro.",
+      "correct_answer": "jogarão"
+    }
+  ],
+  "cartas": [
+    {
+      "f": "O que são depoimentos?",
+      "v": "Declarações feitas publicamente sobre algo ou alguém, como produtos, serviços e pessoas."
+    },
+    {
+      "f": "Em que pessoa os depoimentos costumam ser escritos?",
+      "v": "Na primeira pessoa, do singular (eu) ou do plural (nós), pois quem escreve participou do fato."
+    },
+    {
+      "f": "Qual tempo verbal predomina nos depoimentos?",
+      "v": "O passado, pois as ações relatadas são situações já vividas."
+    },
+    {
+      "f": "Para que servem os depoimentos dos clientes sobre festas?",
+      "v": "Para expressar opiniões sobre os serviços prestados pelas empresas."
+    },
+    {
+      "f": "Os depoimentos trazem só opiniões positivas?",
+      "v": "Não. Podem trazer opiniões negativas ou positivas sobre o que está sendo relatado."
+    },
+    {
+      "f": "Como os depoimentos positivos ajudam as empresas?",
+      "v": "Podem ajudar as empresas a conseguir novos clientes."
+    },
+    {
+      "f": "Depoimento 1: de qual empresa e de qual festa se fala?",
+      "v": "Da Toca do Leão (São Paulo), sobre o aniversário da Rafaela, comemorado pelo terceiro ano."
+    },
+    {
+      "f": "Depoimento 2: o que as crianças e os pais adoraram?",
+      "v": "O ônibus com video games Xbox, Wii e PlayStation, da empresa Rodas da Diversão (Brasília)."
+    },
+    {
+      "f": "Depoimento 3: qual é o título e onde foi publicado?",
+      "v": "“Do sonho ao pesadelo”, publicado no Reclame Aqui."
+    },
+    {
+      "f": "Quais foram os pontos positivos do depoimento 3?",
+      "v": "A recepcionista educada e o fotógrafo prestativo."
+    },
+    {
+      "f": "Qual foi a principal insatisfação do depoimento 3?",
+      "v": "A comida, que não estava boa e não atendia ao combinado."
+    },
+    {
+      "f": "O que significa ser “prestativo”?",
+      "v": "Estar sempre pronto a ajudar."
+    },
+    {
+      "f": "Sinônimo de “memoráveis”",
+      "v": "Inesquecíveis."
+    },
+    {
+      "f": "“Não caia nessa ilusão” pode ser trocado por:",
+      "v": "“Não se engane com essa ilusão.”"
+    },
+    {
+      "f": "Quando usar -am em verbos?",
+      "v": "Em verbos no passado. Exemplo: proporcionaram."
+    },
+    {
+      "f": "Quando usar -ão em verbos?",
+      "v": "Em verbos no futuro. Exemplo: proporcionarão."
+    },
+    {
+      "f": "Como diferenciar a pronúncia de -am e -ão?",
+      "v": "-am é menos forte; -ão é mais forte."
+    },
+    {
+      "f": "Exemplo de verbo em -am que NÃO está no passado",
+      "v": "“Eles cantam” (cantar no presente)."
+    },
+    {
+      "f": "Exemplo de palavra em -ão que NÃO é verbo",
+      "v": "“Porão”, substantivo que nomeia um cômodo."
+    },
+    {
+      "f": "Eles lavaram / Eles lavavam / Eles lavam / Eles lavarão",
+      "v": "Passado / passado / presente / futuro."
+    },
+    {
+      "f": "O que indica “Eles lavariam”?",
+      "v": "Um futuro que poderia acontecer."
+    },
+    {
+      "f": "O que é concordância verbal?",
+      "v": "É o verbo concordar em número e pessoa com o substantivo ou o pronome pessoal a que se refere."
+    },
+    {
+      "f": "Quais são os pronomes pessoais estudados?",
+      "v": "Eu, tu, ele, nós, vós e eles."
+    },
+    {
+      "f": "Complete: Paula e Caio/Eles ______ balões.",
+      "v": "compraram."
+    },
+    {
+      "f": "Complete: Paula e eu/Nós ______ balões.",
+      "v": "compramos."
+    },
+    {
+      "f": "Complete: Eu ______ balões.",
+      "v": "comprei."
+    },
+    {
+      "f": "O que é preciso fazer no planejamento do depoimento escolar?",
+      "v": "Definir o assunto: uma experiência vivida na escola ou alguém da comunidade escolar, para tornar pública a opinião."
+    },
+    {
+      "f": "Quais pontos revisar no depoimento que você escreveu?",
+      "v": "Se está claro o assunto, se a linguagem é adequada, se usou -am nos verbos no passado e se há uma despedida apropriada."
+    },
+    {
+      "f": "O que lembrar ao final do depoimento?",
+      "v": "Assinar, para identificar que o texto é de sua autoria."
+    },
+    {
+      "f": "Onde o depoimento escolar pode circular?",
+      "v": "No mural de um corredor da escola ou em endereços virtuais, como blogs ou sites."
+    },
+    {
+      "f": "Quem criou a pintura “Aniversário da avó” (1915)?",
+      "v": "Philip Leslie Hale, artista estadunidense. É uma pintura a óleo sobre tela."
+    }
+  ],
+  "faq": [
+    {
+      "p": "Qual é o tema principal do Capítulo 15?",
+      "r": "O gênero depoimento, do campo de atuação da vida cotidiana, com leitura e interpretação de textos, verbos terminados em -am e -ão e concordância verbal."
+    },
+    {
+      "p": "O que é um depoimento?",
+      "r": "É uma declaração feita publicamente sobre algo ou alguém. Pode tratar de produtos, serviços e também de pessoas."
+    },
+    {
+      "p": "Por que os depoimentos são escritos em primeira pessoa?",
+      "r": "Porque quem escreve fala de suas próprias vivências, normalmente porque participou do fato. Por isso usa eu ou nós."
+    },
+    {
+      "p": "Qual é o tempo verbal mais comum nos depoimentos?",
+      "r": "O passado, pois as ações relatadas são situações já vividas."
+    },
+    {
+      "p": "Um depoimento precisa ser sempre elogioso?",
+      "r": "Não. Os depoimentos podem trazer opiniões positivas ou negativas, como mostram os depoimentos 1 e 2 (positivos) e o depoimento 3 (negativo)."
+    },
+    {
+      "p": "Qual é o objetivo do gênero depoimento?",
+      "r": "Contar ou relatar uma história para informar as pessoas sobre o que aconteceu em determinado local, em certo momento, e tornar pública uma opinião."
+    },
+    {
+      "p": "O que o depoimento 3 reclama?",
+      "r": "Reclama da comida (não serviram os assados combinados, e os salgadinhos estavam congelados por dentro e foram fritos em óleo velho e sujo) e do cheiro desagradável do ambiente. Elogia apenas a recepcionista e o fotógrafo."
+    },
+    {
+      "p": "Qual a diferença entre o depoimento 1 e o depoimento 3?",
+      "r": "O depoimento 1 elogia o atendimento da Toca do Leão e agradece pelo aniversário da filha. O depoimento 3 critica a comida e o ambiente de um buffet e alerta os leitores para não caírem na ilusão."
+    },
+    {
+      "p": "Quando devo usar -am e quando devo usar -ão nos verbos?",
+      "r": "Use -am para verbos no passado (proporcionaram) e -ão para verbos no futuro (proporcionarão)."
+    },
+    {
+      "p": "Todas as palavras terminadas em -am ou -ão indicam passado ou futuro?",
+      "r": "Não. Existem outras palavras com essas terminações, como “eles cantam” (presente) e “porão” (substantivo). Nesses casos, é preciso estar atento à pronúncia."
+    },
+    {
+      "p": "Como diferenciar -am de -ão pela pronúncia?",
+      "r": "A terminação -am é pronunciada de modo menos forte, e a terminação -ão é pronunciada de modo mais forte."
+    },
+    {
+      "p": "O que é concordância verbal?",
+      "r": "É a relação entre o verbo e a palavra a que ele se refere. O verbo concorda em número e pessoa com o substantivo ou o pronome pessoal. Se a palavra está no singular, o verbo também fica no singular, e o mesmo vale para o plural."
+    },
+    {
+      "p": "Quais são exemplos de concordância verbal do capítulo?",
+      "r": "Paula e Caio/Eles compraram balões; Paula e eu/Nós compramos balões; Eu comprei balões."
+    },
+    {
+      "p": "Como planejar o meu depoimento escolar?",
+      "r": "Escolha o que vai escrever: uma experiência vivida no ambiente escolar ou alguém da comunidade escolar. O objetivo é tornar pública a sua opinião, para toda a comunidade escolar, em produção individual. Registre o assunto e pense no que vai escrever exatamente sobre ele."
+    },
+    {
+      "p": "Que sugestões de assunto o capítulo apresenta?",
+      "r": "Um momento vivido com alguém que trabalha na escola e de quem você admira o trabalho; um evento vivido na escola que foi muito marcante; um colega que está fazendo aniversário e que você gostaria de homenagear publicamente."
+    },
+    {
+      "p": "O que devo lembrar ao escrever e revisar o depoimento?",
+      "r": "Escreva em primeira pessoa (eu/nós) e use verbos no passado, com atenção à grafia correta. Na revisão, verifique se o assunto está claro, se a linguagem é adequada, se usou -am no passado e se há uma despedida apropriada. Lembre-se de assinar ao final."
+    },
+    {
+      "p": "Onde posso publicar o meu depoimento?",
+      "r": "No mural presente em um dos corredores da escola ou em endereços virtuais, como blogs ou sites, com a ajuda e a orientação do professor."
+    },
+    {
+      "p": "O que a tirinha do Garfield mostra no capítulo?",
+      "r": "Jon e Odie fazem uma piada com a idade de Garfield ao colocar uma única vela enorme no bolo. Ele começa apreensivo e termina contrariado, e o capítulo propõe conversar sobre como corrigir uma situação assim para que todos se sintam bem."
+    },
+    {
+      "p": "Qual é a pintura apresentada em “Registros de aniversário”?",
+      "r": "“Aniversário da avó”, de 1915, do artista estadunidense Philip Leslie Hale, óleo sobre tela de 76,84 × 66,68 cm, em coleção particular."
+    }
+  ]
+}

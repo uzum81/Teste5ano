@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Língua Portuguesa</title>
+<style>
+:root{--c:#000099;--bg:#1536df;--card:#fff;--tx:#1f2430;--mut:#5d6479;--ok:#1b9e5a;--no:#122d70;--bd:#dfe3ee}
+@media(prefers-color-scheme:dark){:root{--bg:#161922;--card:#212633;--tx:#eef0f6;--mut:#a7adc0;--bd:#343b4d}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg) url("../02.jpg") center top/cover no-repeat;color:var(--tx);font-size:17px;line-height:1.45}
+header{position:relative;background:var(--c);color:#fff;padding:18px 16px 16px;text-align:center}
+header .em{font-size:40px;line-height:1}
+header h1{margin:4px 0 0;font-size:22px}
+header p{margin:2px 0 0;font-size:14px;opacity:.92}
+.cap-wrap{margin:12px auto 0;max-width:440px}
+.cap-sel{width:100%;appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='white' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 14px center;color:#fff;border:2px solid rgba(255,255,255,.65);border-radius:12px;padding:10px 38px 10px 14px;font-size:15px;font-weight:700;cursor:pointer;text-align:left}
+.cap-sel:focus{outline:none;background-color:rgba(255,255,255,.3)}
+.cap-sel option{background:#fff;color:#1f2430;font-weight:600}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px;position:sticky;top:0;background:var(--bg);z-index:5}
+nav button{border:2px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;padding:10px 2px;font-size:14px;font-weight:600;cursor:pointer}
+nav button b{display:block;font-size:20px}
+nav button.on{border-color:var(--c);background:var(--c);color:#fff}
+main{max-width:720px;margin:0 auto;padding:4px 12px 28px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:10px 0}
+details{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin:10px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none}
+summary::after{content:"＋";float:right;color:var(--c)}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 14px;color:var(--tx)}
+.btn{background:var(--c);color:#fff;border:0;border-radius:12px;padding:13px 20px;font-size:17px;font-weight:700;cursor:pointer;width:100%;margin-top:10px}
+.btn.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+.bar{height:10px;background:var(--bd);border-radius:9px;overflow:hidden;margin:6px 0 12px}
+.bar i{display:block;height:100%;background:var(--c);transition:width .3s}
+.meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
+.q{font-size:19px;font-weight:700;margin:6px 0 12px}
+.op{display:block;width:100%;text-align:left;background:var(--card);color:var(--tx);border:2px solid var(--bd);border-radius:12px;padding:13px 14px;margin:8px 0;font-size:17px;cursor:pointer}
+.op:active{transform:scale(.99)}
+.op.ok{border-color:var(--ok);background:rgba(27,158,90,.15)}
+.op.no{border-color:var(--no);background:rgba(214,69,61,.14)}
+.exp{margin-top:8px;padding:10px 12px;border-left:4px solid var(--c);background:var(--bg);border-radius:8px;font-size:15px}
+.big{font-size:56px;text-align:center;margin:6px 0}
+.center{text-align:center}
+.flash{min-height:190px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:22px;font-weight:700;cursor:pointer;border:3px dashed var(--c);border-radius:18px;padding:18px;background:var(--card);user-select:none}
+.flash.back{background:var(--c);color:#fff;border-style:solid}
+.flash small{display:block;font-size:13px;font-weight:500;opacity:.75;margin-top:8px}
+.row{display:flex;gap:8px}.row .btn{margin-top:10px}
+.vazio{text-align:center;color:var(--mut);padding:30px 10px}
+.voltar{position:absolute;top:10px;left:10px;display:flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.22);color:#fff;text-decoration:none;font-weight:700;font-size:15px;
+  padding:8px 14px;border-radius:999px;border:2px solid rgba(255,255,255,.6);
+  box-shadow:0 3px 8px rgba(0,0,0,.2);transition:transform .15s}
+.voltar:hover,.voltar:focus-visible{transform:scale(1.07);background:rgba(255,255,255,.35)}
+.voltar:active{transform:scale(.95)}
+.voltar span{font-size:18px;line-height:1}
+</style></head><body>
+<header>
+  <a class="voltar" href="../" target="_top" rel="noopener"><span>⬅️</span> Início</a>
+  <div class="em" id="em"></div>
+  <h1 id="tt"></h1>
+  <p id="sub"></p>
+  <div class="cap-wrap" id="cap-wrap" hidden>
+    <select class="cap-sel" id="cap-sel" aria-label="Selecionar capítulo"></select>
+  </div>
+</header>
+<nav id="nav"></nav>
+<main id="app"></main>
+
+<script>
+/* ==========================================================
+   ÁREA DE CONTEÚDO — CONFIGURAÇÃO DA MATÉRIA E CAPÍTULOS
+   ----------------------------------------------------------
+   Adicione um item na lista "capitulos" para cada capítulo do
+   livro e aponte para o respectivo arquivo .json na pasta.
+   ========================================================== */
+const CONTEUDO = {
+  id: "portugues",
+  emoji: "📚",
+  titulo: "Língua Portuguesa",
+  subtitulo: "Leitura, Escrita e Gramática",
+  capitulos: [
+    { id: "cap1",  nome: "Capítulo 1 · Em breve 01", arquivo: "cap1.json" },
+    { id: "cap2",  nome: "Capítulo 2 · Em breve", arquivo: "cap2.json" },
+    { id: "cap3",  nome: "Capítulo 3 · Em breve", arquivo: "cap3.json" },
+    { id: "cap4",  nome: "Capítulo 4 · Em breve", arquivo: "cap4.json" },
+    { id: "cap5",  nome: "Capítulo 5 · Em breve", arquivo: "cap5.json" },
+    { id: "cap6",  nome: "Capítulo 6 · Em breve", arquivo: "cap6.json" },
+    { id: "cap7",  nome: "Capítulo 7 · Em breve", arquivo: "cap7.json" },
+    { id: "cap8",  nome: "Capítulo 8 · Em breve", arquivo: "cap8.json" },
+    { id: "cap9",  nome: "Capítulo 9 · Em breve", arquivo: "cap9.json" },
+    { id: "cap10", nome: "Capítulo 10 · Em breve", arquivo: "cap10.json" },
+    { id: "cap11", nome: "Capítulo 11 · Em breve", arquivo: "cap11.json" },
+    { id: "cap12", nome: "Capítulo 12 · Em breve", arquivo: "cap12.json" },
+    { id: "cap13", nome: "Capítulo 13 · Em breve", arquivo: "cap13.json" },
+    { id: "cap14", nome: "Capítulo 14 · Em breve", arquivo: "cap14.json" },
+    { id: "cap15", nome: "Capítulo 15 · Em breve", arquivo: "cap15.json" },
+    { id: "cap16", nome: "Capítulo 16 · Escritores e seus livros maravilhosos", arquivo: "cap16.json" }
+  ]
+};
+
+/* ============== FIM DA ÁREA DE CONTEÚDO ================== */
+
+const RODADA = 30; // nº de perguntas por partida do quiz
+const C = CONTEUDO, $ = s => document.querySelector(s);
+const esc = t => String(t==null?"":t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m])).replace(/\n/g,"<br>");
+const shuf = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]} return a };
+const vazio = (m)=>`<div class="vazio"><div class="big">🚧</div>${m||"Ainda não há conteúdo aqui. Volte em breve!"}</div>`;
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+$("#em").textContent = C.emoji;
+$("#tt").textContent = C.titulo;
+$("#sub").textContent = C.subtitulo || "";
+
+const TABS=[["resumo","📖","Resumo"],["quiz","🎯","Quiz"],["cartas","🃏","Cartas"],["faq","❓","FAQ"]];
+$("#nav").innerHTML = TABS.map(t=>`<button data-t="${t[0]}"><b>${t[1]}</b>${t[2]}</button>`).join("");
+$("#nav").onclick = e => { const b=e.target.closest("button"); if(b) go(b.dataset.t) };
+
+let tabAtual = "resumo";
+let capAtual = "";
+let dadosCap = { resumo:[], quiz:[], cartas:[], faq:[] };
+const cacheCaps = {};
+
+/* ---------- SELETOR DE CAPÍTULOS ---------- */
+function initCapitulos(){
+  const caps = C.capitulos || [];
+  if(!caps.length){ $("#app").innerHTML = vazio("Nenhum capítulo configurado."); return; }
+
+  const sel = $("#cap-sel");
+  let opts = caps.map(c => `<option value="${esc(c.id)}">${esc(c.nome)}</option>`).join("");
+  if(caps.length > 1){
+    opts += `<option value="todos">🌟 Todos os capítulos (Revisão geral)</option>`;
+  }
+  sel.innerHTML = opts;
+  $("#cap-wrap").hidden = false;
+
+  // Permite abrir direto em um capítulo via URL (ex: 1-portugues.html?cap=cap2)
+  const paramCap = new URLSearchParams(location.search).get("cap");
+  const existe = caps.some(c => c.id === paramCap) || paramCap === "todos";
+  capAtual = existe ? paramCap : caps[0].id;
+  sel.value = capAtual;
+
+  sel.onchange = () => {
+    capAtual = sel.value;
+    carregarCapitulo(capAtual);
+  };
+
+  carregarCapitulo(capAtual);
+}
+
+function normalizarDados(raw){
+  if(!raw || typeof raw !== "object") return { resumo:[], quiz:[], cartas:[], faq:[] };
+  return {
+    resumo: Array.isArray(raw.resumo) ? raw.resumo : [],
+    quiz: Array.isArray(raw.questions) ? raw.questions : (Array.isArray(raw.quiz) ? raw.quiz : []),
+    cartas: Array.isArray(raw.cartas) ? raw.cartas : [],
+    faq: Array.isArray(raw.faq) ? raw.faq : []
+  };
+}
+
+/* Pasta desta página, sempre terminando em "/". Funciona com /portugues, /portugues/ e /portugues/index.html */
+const PASTA = (() => {
+  const p = location.pathname;
+  if(/\.[a-z0-9]+$/i.test(p)) return p.replace(/[^/]*$/, "");
+  return p.endsWith("/") ? p : p + "/";
+})();
+
+async function buscarJson(arquivo){
+  const url = PASTA + arquivo;
+  const r = await fetch(url, { cache: "no-store" });
+  if(!r.ok) throw new Error("HTTP " + r.status + " em " + url);
+  try{ return normalizarDados(await r.json()); }
+  catch(e){ throw new Error("JSON inválido em " + url + " (" + e.message + ")"); }
+}
+
+async function carregarCapitulo(id){
+  if(cacheCaps[id]){
+    dadosCap = cacheCaps[id];
+    go(tabAtual);
+    return;
+  }
+
+  $("#app").innerHTML = `<div class="vazio"><div class="big">⏳</div>Carregando conteúdo...</div>`;
+
+  if(id === "todos"){
+    const resultados = await Promise.allSettled(
+      C.capitulos.map(async c => {
+        if(!cacheCaps[c.id]) cacheCaps[c.id] = await buscarJson(c.arquivo);
+        return cacheCaps[c.id];
+      })
+    );
+    const combinado = { resumo:[], quiz:[], cartas:[], faq:[] };
+    resultados.forEach(res => {
+      if(res.status === "fulfilled"){
+        combinado.resumo.push(...res.value.resumo);
+        combinado.quiz.push(...res.value.quiz);
+        combinado.cartas.push(...res.value.cartas);
+        combinado.faq.push(...res.value.faq);
+      }
+    });
+    cacheCaps["todos"] = combinado;
+    dadosCap = combinado;
+    go(tabAtual);
+    return;
+  }
+
+  const capObj = C.capitulos.find(c => c.id === id);
+  try{
+    const dados = await buscarJson(capObj.arquivo);
+    cacheCaps[id] = dados;
+    dadosCap = dados;
+    go(tabAtual);
+  }catch(e){
+    dadosCap = { resumo:[], quiz:[], cartas:[], faq:[] };
+    console.error(e);
+    $("#app").innerHTML = vazio(`Ainda não há conteúdo publicado para <b>${esc(capObj.nome)}</b>.<br><small>${esc(e.message)}</small>`);
+  }
+}
+
+function go(t){
+  tabAtual = t;
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+  ({resumo,quiz:startQuiz,cartas,faq})[t]();
+  window.scrollTo(0,0);
+}
+
+/* ---------- RESUMO ---------- */
+function resumo(){
+  const r = dadosCap.resumo || [];
+  $("#app").innerHTML = r.length ? r.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(x.titulo)}</summary><p>${esc(x.texto)}</p></details>`).join("") : vazio();
+}
+
+/* ---------- FAQ ---------- */
+function faq(){
+  const r = dadosCap.faq || [];
+  $("#app").innerHTML = r.length ? r.map(x=>`<details><summary>${esc(x.p)}</summary><p>${esc(x.r)}</p></details>`).join("") : vazio();
+}
+
+/* ---------- QUIZ ---------- */
+let Q=[],qi=0,sc=0,done=false;
+function startQuiz(){
+  const raw = dadosCap.quiz || [];
+  const validas = raw.filter(q => Array.isArray(q.options) ? (q.options.length > 0 && q.correct_answer) : (Array.isArray(q.o) && q.o.length > 0));
+  if(!validas.length){ $("#app").innerHTML=vazio("Ainda não há perguntas neste quiz. Volte em breve!"); return }
+  Q=shuf(validas).slice(0,RODADA).map(q=>{
+    if(q.question !== undefined){
+      const respCerta = String(q.correct_answer).trim();
+      return {
+        p: q.question,
+        dica: q.hint || "",
+        e: q.explanation || "",
+        o: shuf(q.options.map(t => ({ t, ok: String(t).trim() === respCerta })))
+      };
+    }
+    return { p: q.p, dica: q.dica || "", e: q.e || "", o: shuf(q.o.map((t,i) => ({ t, ok: i === q.c }))) };
+  });
+  qi=0; sc=0; showQ();
+}
+function showQ(){
+  if(qi>=Q.length) return fim();
+  done=false; const q=Q[qi], pct=Math.round(qi/Q.length*100), best=store.get(`best_${C.id}_${capAtual}`);
+  $("#app").innerHTML=`<div class="card">
+    <div class="meta"><span>Pergunta ${qi+1} de ${Q.length}</span><span>⭐ ${sc}${best?` · recorde ${best}`:""}</span></div>
+    <div class="bar"><i style="width:${pct}%"></i></div>
+    <div class="q">${esc(q.p)}</div>
+    ${q.dica?`<div id="dica-box"><button class="btn sec" id="btn-dica" style="padding:8px 12px;font-size:14px;margin:0 0 10px;width:auto">💡 Ver dica</button></div>`:""}
+    ${q.o.map((o,i)=>`<button class="op" data-i="${i}">${esc(o.t)}</button>`).join("")}
+    <div id="fb"></div></div>`;
+  if(q.dica) $("#btn-dica").onclick=()=>{ $("#dica-box").innerHTML=`<div class="exp" style="margin:0 0 10px">💡 <b>Dica:</b> ${esc(q.dica)}</div>` };
+  document.querySelectorAll(".op").forEach(b=>b.onclick=()=>resp(+b.dataset.i));
+}
+function resp(i){
+  if(done) return; done=true; const q=Q[qi], ok=q.o[i].ok; if(ok) sc++;
+  document.querySelectorAll(".op").forEach((b,k)=>{ if(q.o[k].ok) b.classList.add("ok"); else if(k===i) b.classList.add("no") });
+  $("#fb").innerHTML=`<div class="exp">${ok?"🎉 <b>Muito bem!</b>":"💡 <b>Quase!</b> A resposta certa está em verde."}${q.e?"<br>"+esc(q.e):""}</div>
+    <button class="btn" id="nx">${qi+1<Q.length?"Próxima ➜":"Ver resultado 🏁"}</button>`;
+  $("#nx").onclick=()=>{qi++;showQ()};
+}
+function fim(){
+  const chaveRecorde = `best_${C.id}_${capAtual}`;
+  const r=sc/Q.length, st=r>=.9?3:r>=.6?2:r>=.3?1:0, best=+store.get(chaveRecorde)||0;
+  if(sc>best) store.set(chaveRecorde,sc);
+  $("#app").innerHTML=`<div class="card center"><div class="big">${"⭐".repeat(st)||"💪"}</div>
+    <h2>${sc} de ${Q.length} acertos</h2>
+    <p>${st===3?"Incrível! Você mandou muito bem!":st>=1?"Bom trabalho! Que tal tentar de novo?":"Continue praticando, você chega lá!"}</p>
+    <button class="btn" id="again">Jogar de novo 🔁</button>
+    <button class="btn sec" id="rev">Estudar o resumo 📖</button></div>`;
+  $("#again").onclick=startQuiz; $("#rev").onclick=()=>go("resumo");
+}
+
+/* ---------- CARTAS ---------- */
+let D=[],ci=0,back=false;
+function cartas(){
+  const lista = dadosCap.cartas || [];
+  if(!lista.length){ $("#app").innerHTML=vazio("Ainda não há cartas. Volte em breve!"); return }
+  D=shuf(lista); ci=0; back=false; showCard();
+}
+function showCard(){
+  const c=D[ci];
+  $("#app").innerHTML=`<div class="meta" style="margin-top:10px"><span>Carta ${ci+1} de ${D.length}</span><span>Toque na carta para virar</span></div>
+    <div class="bar"><i style="width:${(ci+1)/D.length*100}%"></i></div>
+    <div class="flash ${back?"back":""}" id="fl">${esc(back?c.v:c.f)}<small>${back?"resposta":"pergunta"}</small></div>
+    <div class="row"><button class="btn sec" id="pv">⬅ Anterior</button><button class="btn" id="nt">Próxima ➜</button></div>
+    <button class="btn sec" id="sh">🔀 Embaralhar</button>`;
+  $("#fl").onclick=()=>{back=!back;showCard()};
+  $("#pv").onclick=()=>{ci=(ci-1+D.length)%D.length;back=false;showCard()};
+  $("#nt").onclick=()=>{ci=(ci+1)%D.length;back=false;showCard()};
+  $("#sh").onclick=cartas;
+}
+
+initCapitulos();
+</script>
+</body></html>

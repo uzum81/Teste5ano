@@ -1,0 +1,509 @@
+{
+  "title": "Língua Portuguesa - Capítulo 14",
+  "type": "quiz",
+  "resumo": [
+  {
+    "titulo": "Valorização da Diversidade e Empatia",
+    "texto": "O capítulo enfatiza a importância de conviver com as diferenças e aprender com elas, ressaltando que a diversidade de formas de ser, pensar e agir torna o mundo mais interessante e que todas as pessoas possuem contribuições para oferecer à sociedade."
+  },
+  {
+    "titulo": "Cartazes de Campanha de Conscientização",
+    "texto": "Explora as características desse gênero textual, mostrando como o uso de textos, imagens, cores e diferentes formatos de letras serve para chamar a atenção do leitor e convidar a população a refletir e mudar atitudes."
+  },
+  {
+    "titulo": "Inclusão Social pelo Esporte",
+    "texto": "Apresenta o exemplo do projeto paradesportivo em Toledo (PR), que promove a inclusão social de crianças e adolescentes com deficiência por meio de modalidades esportivas adaptadas."
+  },
+  {
+    "titulo": "Classe Gramatical dos Numerais",
+    "texto": "Define e classifica os numerais em cardinais (quantidades exatas), ordinais (ordem em uma sequência), multiplicativos (quantidade multiplicada) e fracionários (quantidade dividida)."
+  },
+  {
+    "titulo": "Ortografia da Letra H",
+    "texto": "Revisa a regra ortográfica de que a letra H no início de palavras não representa nenhum som, exemplificada por termos como homenagem, herói e hino."
+  }
+  ],
+  "questions": [
+    {
+      "question": "Qual é a principal função social de um cartaz de campanha de conscientização, como o apresentado no Ministério da Saúde com o tema 'Todos juntos, aprendendo com as diferenças!'?",
+      "options": [
+        "Denunciar anonimamente estabelecimentos públicos que não possuem rampas ou elevadores adaptados.",
+        "Informar os leitores sobre as regras de trânsito e penalidades aplicadas ao descumprimento de leis de acessibilidade.",
+        "Convidar a sociedade a refletir sobre um tema importante e incentivar mudanças de atitude para o bem-estar coletivo.",
+        "Divulgar a venda de ingressos e horários para um evento esportivo exclusivo de pessoas com deficiência."
+      ],
+      "hint": "Pense no objetivo que esse tipo de texto público tem ao se dirigir à sociedade.",
+      "correct_answer": "Convidar a sociedade a refletir sobre um tema importante e incentivar mudanças de atitude para o bem-estar coletivo."
+    },
+    {
+      "question": "No cartaz da campanha, o slogan 'TODOS JUNTOS, APRENDENDO COM AS DIFERENÇAS!' foi escrito com letras garrafais e cores destacadas. Qual efeito de sentido essa escolha gráfica produz no leitor?",
+      "options": [
+        "Demonstra que a mensagem do cartaz contém um aviso secreto ou confidencial.",
+        "Diminui a importância do texto escrito para priorizar apenas as ilustrações ao redor.",
+        "Indica que o texto deve ser lido apenas por adultos e professores da escola.",
+        "Chama a atenção do leitor de forma imediata, simulando uma voz forte e enfatizando a ideia central da campanha."
+      ],
+      "hint": "Considere o impacto visual e como a tipografia chama a atenção para a mensagem central.",
+      "correct_answer": "Chama a atenção do leitor de forma imediata, simulando uma voz forte e enfatizando a ideia central da campanha."
+    },
+    {
+      "question": "Quais dos seguintes recursos são utilizados em cartazes de conscientização para tornar a mensagem mais persuasiva e expressiva?",
+      "options": [
+        "Variação intentional de cores, tamanhos e fontes de letras para destacar termos essenciais.",
+        "Inclusão obrigatoria de longos capítulos explicativos sem imagens para aprofundamento acadêmico.",
+        "Combinação de ilustrações ou imagens expressivas com textos verbais explicativos.",
+        "Uso de slogans em destaque visual para sintetizar a mensagem principal."
+      ],
+      "hint": "Identifique os elementos visuais e textuais combinados no gênero cartaz.",
+      "correct_answer": "Variação intentional de cores, tamanhos e fontes de letras para destacar termos essenciais."
+    },
+    {
+      "question": "Observe o primeiro quadrinho do cartaz da campanha, que apresenta a pergunta: 'Já pensou se todas as pessoas fossem iguais? Que tédio!'. De que modo a imagem desse quadrinho reforça a mensagem escrita?",
+      "options": [
+        "Desenha crianças praticando esportes diferentes para mostrar a importância da atividade física.",
+        "Representa uma sala de aula silenciosa onde os alunos estão estudando para uma prova difícil.",
+        "Mostra quatro meninas exatamente idênticas em aparência e roupas, ilustrando como a falta de diversidade tornaria o mundo monótono.",
+        "Apresenta pessoas brigando por não concordarem com a opinião umas das outras."
+      ],
+      "hint": "Examine a aparência das personagens desenhadas nesse quadrinho específico.",
+      "correct_answer": "Mostra quatro meninas exatamente idênticas em aparência e roupas, ilustrando como a falta de diversidade tornaria o mundo monótono."
+    },
+    {
+      "question": "Na frase do cartaz 'Mas existem diferenças que a sociedade não entende', qual é a função gramatical e o sentido estabelecido pela palavra em destaque ('Mas')?",
+      "options": [
+        "Explicar a causa exata pela qual todas as pessoas deveriam se vestir da mesma maneira.",
+        "Indicar uma adição de elementos idênticos aos que foram descritos nos quadros anteriores.",
+        "Introduzir uma oposição ou contraste em relação à ideia anterior, mostrando que, embora a diversidade seja positiva, algumas diferenças ainda enfrentam incompreensão e preconceito.",
+        "Concluir um raciocínio matemático sobre a quantidade total de alunos em uma escola."
+      ],
+      "hint": "Considere a relação que essa conjunção cria entre a ideia de diversidade ser interessante e os desafios sociais vividos.",
+      "correct_answer": "Introduzir uma oposição ou contraste em relação à ideia anterior, mostrando que, embora a diversidade seja positiva, algumas diferenças ainda enfrentam incompreensão e preconceito."
+    },
+    {
+      "question": "Com base nas vinhetas do cartaz de conscientização do Ministério da Saúde, quais formas de viver e se expressar são exemplificadas como diferenças que a sociedade nem sempre entende?",
+      "options": [
+        "Pessoas que falam de um jeito diferente (como usuários da língua de sinais).",
+        "Pessoas com deficiência visual que não enxergam como a maioria.",
+        "Pessoas que se recusam a frequentar a escola ou aprender com os colegas.",
+        "Pessoas que andam de um jeito diferente (como usuários de cadeira de rodas)."
+      ],
+      "hint": "Relembre as situações de acessibilidade e ritmos apresentados nos quadros centrais.",
+      "correct_answer": "Pessoas que falam de um jeito diferente (como usuários da língua de sinais)."
+    },
+    {
+      "question": "No trecho final do cartaz, afirma-se: 'TODAS as pessoas têm contribuições para dar, se TODAS tiverem a mesma oportunidade de aprender e conviver.' Por que a palavra 'TODAS' aparece em caixa alta e destacada duas vezes?",
+      "options": [
+        "Para mostrar que a palavra foi escrita com erro ortográfico e precisa ser corrigida.",
+        "Para limitar o alcance da campanha aos alunos do sexo feminino.",
+        "Para reforçar que a inclusão e o respeito devem ser universais, sem excluir nenhuma pessoa por qualquer tipo de limitação ou diferença.",
+        "Para indicar que apenas as pessoas que tiram notas altas podem contribuir com a sociedade."
+      ],
+      "hint": "Reflita sobre o princípio de igualdade de direitos e universalidade na inclusão.",
+      "correct_answer": "Para reforçar que a inclusão e o respeito devem ser universais, sem excluir nenhuma pessoa por qualquer tipo de limitação ou diferença."
+    },
+    {
+      "question": "Ao analisar o rodapé do cartaz de campanha apresentado no material, identifica-se que ele foi fruto de uma parceria institucional. Quais entidades ou órgãos assinam a divulgação dessa campanha?",
+      "options": [
+        "Governo Federal",
+        "Fundação Victor Civita",
+        "Ministério da Saúde",
+        "Comitê Olímpico Internacional"
+      ],
+      "hint": "Verifique os logotipos e identificações presentes na parte inferior da imagem do cartaz.",
+      "correct_answer": "Governo Federal"
+    },
+    {
+      "question": "Leia o trecho da notícia contida no material: 'No município de Toledo, no Paraná, um projeto vem promovendo a inclusão e valorização das pessoas com deficiência através do esporte: o Clube Escolar Paradesportivo.' Qual é o objetivo central desse projeto de acordo com o texto?",
+      "options": [
+        "Substituir o ensino regular das escolas por aulas diárias obrigatórias de futebol de campo.",
+        "Promover a inclusão social, a valorização e a autonomia de crianças e adolescentes com deficiência por meio de práticas esportivas adaptadas.",
+        "Treinar atletas exclusivamente para competições profissionais adultas no exterior.",
+        "Construir estádios de grande porte para arrecadar fundos com venda de ingressos na região norte do Brasil."
+      ],
+      "hint": "Foque no impacto social do projeto na vida das crianças e adolescentes atendidos.",
+      "correct_answer": "Promover a inclusão social, a valorização e a autonomia de crianças e adolescentes com deficiência por meio de práticas esportivas adaptadas."
+    },
+    {
+      "question": "De acordo com as informações da notícia sobre o Clube Escolar Paradesportivo de Toledo, quais das modalidades a seguir são oferecidas aos alunos atendi dos no projeto?",
+      "options": [
+        "Dança e Capoeira",
+        "Handball em cadeira de rodas",
+        "Tênis de mesa adaptado",
+        "Fórmula 1 e Automobilismo"
+      ],
+      "hint": "Relembre as atividades adaptadas e corporais mencionadas no corpo da notícia.",
+      "correct_answer": "Dança e Capoeira"
+    },
+    {
+      "question": "Na notícia, é relatada uma experiência marcante de alunos surdos que praticam capoeira no projeto: eles descobrem os movimentos no ritmo de um 'berimbau imaginário'. Como o professor explica a forma como essas crianças percebem o som?",
+      "options": [
+        "Elas utilizam aparelhos eletrônicos de amplificação sonora em volume máximo.",
+        "Elas leem a letra das músicas em livros impressos antes de começar a ginga.",
+        "Elas apenas imitam os movimentos do professor sem sentir qualquer tipo de ritmo.",
+        "Elas sentem o som e a batida internamente, comparando essa percepção ao ritmo do próprio coração."
+      ],
+      "hint": "Pense na sensibilidade corporal e na percepção interna do ritmo descrita no depoimento.",
+      "correct_answer": "Elas sentem o som e a batida internamente, comparando essa percepção ao ritmo do próprio coração."
+    },
+    {
+      "question": "O atleta Leonardo Zuffo é descrito na notícia como 'o menino de ouro das quadras de Toledo'. Por que o jornalista utilizou a expressão metáfora 'menino de ouro' para se referir a ele?",
+      "options": [
+        "Devido ao fato de ter nascido em uma família de mineradores de ouro no Paraná.",
+        "Em razão de suas conquistas expressivas no parabadminton, incluindo a vitória em diversos troféus e medalhas para o Brasil.",
+        "Porque ele utiliza uniformes e raquetes fabricados inteiramente com ouro de verdade.",
+        "Porque ele é o único morador da cidade de Toledo autorizado a praticar esportes."
+      ],
+      "hint": "Associe o termo ao desempenho esportivo vitorioso e ao valor do jovem atleta.",
+      "correct_answer": "Em razão de suas conquistas expressivas no parabadminton, incluindo a vitória em diversos troféus e medalhas para o Brasil."
+    },
+    {
+      "question": "A partir da leitura dos textos sobre convivência, esportes adaptados e direitos humanos, quais termos e conceitos se conectam diretamente ao significado de 'inclusão social'?",
+      "options": [
+        "Igualdade de Direitos",
+        "Preconceito e Segregação",
+        "Empatia e Convivência",
+        "Respeito e Valorização"
+      ],
+      "hint": "Selecione atitudes e valores éticos que promovem o acolhimento de todos em sociedade.",
+      "correct_answer": "Igualdade de Direitos"
+    },
+    {
+      "question": "Considere a frase: 'Nesta sexta, ocorreu a terceira edição do evento de inclusão social.' Como se classifica a palavra destacada ('terceira') quanto à classe gramatical dos numerais?",
+      "options": [
+        "Numeral cardinal, pois indica uma contagem exata e absoluta de elementos soltos.",
+        "Numeral fracionário, pois representa uma parte dividida do evento.",
+        "Numeral multiplicativo, pois mostra que o evento aumentou de tamanho por três vezes.",
+        "Numeral ordinal, pois indica a posição ou a ordem de um elemento em uma sequência determinada."
+      ],
+      "hint": "Analise se a palavra indica quantidade exata, divisão, multiplicação ou ordem de uma sequência.",
+      "correct_answer": "Numeral ordinal, pois indica a posição ou a ordem de um elemento em uma sequência determinada."
+    },
+    {
+      "question": "Analise as definições abaixo sobre as classes de numerais estudadas na unidade: I. Numerais que indicam quantidades exatas (ex: dois, cinco, cem). II. Numerais que indicam a ordem de algo em uma sequência (ex: primeiro, segundo). III. Numerais que indicam uma quantidade multiplicada (ex: dobro, triplo). IV. Numerais que indicam uma quantidade dividida (ex: meio, metade, terço). Assinale a opção que apresenta a ordem correta das classificações de I a IV:",
+      "options": [
+        "I. Ordinais / II. Cardinais / III. Fracionários / IV. Multiplicativos",
+        "I. Cardinais / II. Multiplicativos / III. Ordinais / IV. Fracionários",
+        "I. Fracionários / II. Ordinais / III. Multiplicativos / IV. Cardinais",
+        "I. Cardinais / II. Ordinais / III. Multiplicativos / IV. Fracionários"
+      ],
+      "hint": "Relacione cada conceito ao nome exato de sua categoria de numeral.",
+      "correct_answer": "I. Cardinais / II. Ordinais / III. Multiplicativos / IV. Fracionários"
+    },
+    {
+      "question": "Releia os trechos a seguir extraídos do material e identifique quais das opções contêm palavras classificadas como numerais cardinais:",
+      "options": [
+        "'A obra Etnias tem 15 metros de altura e 170 metros de largura.'",
+        "'...Leonardo, que nasceu sem as duas pernas, treina três horas e meia todos os dias.'",
+        "'Nesta sexta, ocorreu a terceira edição do evento...'",
+        "'Desde 2006, 50 crianças e adolescentes com algum tipo de deficiência são atendidos...'"
+      ],
+      "hint": "Procure por palavras que indiquem contagem exata e matemática de unidades.",
+      "correct_answer": "'A obra Etnias tem 15 metros de altura e 170 metros de largura.'"
+    },
+    {
+      "question": "No trecho 'Leonardo [...] treina três horas e meia todos os dias', a palavra 'meia' é um numeral. Qual é a sua classificação específica e o que ela representa nessa frase?",
+      "options": [
+        "Numeral multiplicativo, pois multiplica o número de horas por dois.",
+        "Substantivo comum que se refere à peça de vestuário usada nos pés.",
+        "Numeral ordinal, pois indica que a hora ocupa o meio de uma fila.",
+        "Numeral fracionário, pois indica a metade de uma unidade inteira de tempo (meia hora = 30 minutos)."
+      ],
+      "hint": "Pense no resultado da divisão de uma hora inteira (60 minutos) ao meio.",
+      "correct_answer": "Numeral fracionário, pois indica a metade de uma unidade inteira de tempo (meia hora = 30 minutos)."
+    },
+    {
+      "question": "Considere a sentença a seguir: 'Caio aprendeu a dar um salto triplo na ginástica e, com isso, ganhou o dobro de pontos.' As palavras 'triplo' e 'dobro' pertencem a qual subclasse dos numerais?",
+      "options": [
+        "Numerais cardinais simples, pois não sofrem alteração de valor numérico.",
+        "Numerais ordinais, pois colocam os saltos em primeiro e segundo lugar.",
+        "Numerais fracionários, pois dividem o salto e os pontos por dois e por três.",
+        "Numerais multiplicativos, pois expressam o aumento proporcional ou a multiplicação de uma quantidade (três vezes e duas vezes)."
+      ],
+      "hint": "Observe se esses termos indicam multiplicação de uma quantidade por três ou por dois.",
+      "correct_answer": "Numerais multiplicativos, pois expressam o aumento proporcional ou a multiplicação de uma quantidade (três vezes e duas vezes)."
+    },
+    {
+      "question": "Ao reescrever frases adaptando o gênero ou o número dos substantivos, os numerais concordam com o nome a que se referem. Quais das frases abaixo apresentam a concordância do numeral realizada de forma correta?",
+      "options": [
+        "O evento deste ano contou com o dobro de pessoas voluntárias.",
+        "Ela foi a terceira colocada no campeonato de corrida.",
+        "As dois meninas correram meio maratona no domingo.",
+        "Em duas salas adaptadas, as crianças realizaram várias atividades."
+      ],
+      "hint": "Verifique a flexão de gênero (masculino/feminino) e número (singular/plural) nos numerais.",
+      "correct_answer": "O evento deste ano contou com o dobro de pessoas voluntárias."
+    },
+    {
+      "question": "Durante o estudo da ortografia da língua portuguesa, analisou-se o comportamento da letra 'H' no início de palavras como 'homenagem', 'herói', 'hino' e 'história'. Qual é a regra ortográfica e fonética relativa a essa letra na posição inicial de palavras simples?",
+      "options": [
+        "A letra H no início da palavra não representa nenhum som (é muda), mantendo-se a pronúncia da vogal que a segue.",
+        "O uso do H no início das palavras altera a sílaba tônica para a última posição.",
+        "A letra H deve ser obrigatoriamente pronunciada com o som da consoante 'J'.",
+        "A letra H no início da palavra tem som forte de /r/, semelhante ao som da palavra 'rato'."
+      ],
+      "hint": "Pense sobre o som (fonema) produzido pela letra H quando ela abre uma palavra.",
+      "correct_answer": "A letra H no início da palavra não representa nenhum som (é muda), mantendo-se a pronúncia da vogal que a segue."
+    },
+    {
+      "question": "Com base na regra da letra H inicial muda, quais das seguintes palavras do vocabulário da unidade seguem exatamente essa convenção ortográfica?",
+      "options": [
+        "Habilidade",
+        "Hoje",
+        "Há (forma do verbo haver)",
+        "Olhar"
+      ],
+      "hint": "Selecione as palavras que começam com H sem valor sonoro próprio.",
+      "correct_answer": "Habilidade"
+    },
+    {
+      "question": "Na seção '+ATITUDE' do livro, é abordado o conceito de 'empatia'. Como o texto conceitua essa habilidade fundamental para a vida em sociedade?",
+      "options": [
+        "A capacidade de buscar entender como é estar no lugar de outra pessoa, compreendendo seus sentimentos e necessidades.",
+        "A habilidade de vencer todas as competições esportivas sem precisar de ajuda dos colegas.",
+        "O hábito de isolar-se em sala de aula para evitar conversar com pessoas diferentes.",
+        "A obrigação de concordar com todas as opiniões alheias, mesmo que elas causem mal a alguém."
+      ],
+      "hint": "Pense no ato de se colocar mentalmente e emocionalmente na situação vivida por outra pessoa.",
+      "correct_answer": "A capacidade de buscar entender como é estar no lugar de outra pessoa, compreendendo seus sentimentos e necessidades."
+    },
+    {
+      "question": "A seção 'De olho na imagem' apresenta a famosa obra de arte mural intitulada 'Etnias', criada pelo artista plástico Eduardo Kobra. Quais das opções a seguir expressam temas ou características marcantes dessa obra visual?",
+      "options": [
+        "Pintura em miniatura feita sobre uma pequena tela de quadro para ser guardada em um estojo.",
+        "Reconhecimento no Livro dos Recordes (Guinness Book) como o maior grafite do mundo.",
+        "Criação realizada na época dos Jogos Olímpicos de 2016 no Rio de Janeiro.",
+        "Valorização da diversidade das etnias e dos povos de diferentes partes do planeta."
+      ],
+      "hint": "Considere o tema da diversidade cultural e os fatos sobre essa obra de arte urbana de grande escala.",
+      "correct_answer": "Reconhecimento no Livro dos Recordes (Guinness Book) como o maior grafite do mundo."
+    },
+    {
+      "question": "A grandeza do mural 'Etnias' de Eduardo Kobra é expressa por dados numéricos impressionantes. De acordo com o texto explicativo do livro, quais são as medidas e a quantidade de material utilizado nessa obra?",
+      "options": [
+        "100 metros de altura e 100 metros de largura, sem o uso de qualquer lata de tinta spray.",
+        "500 metros de altura, 1.000 metros de largura, 50.000 baldes de tinta e 1.000 elevadores.",
+        "2 metros de altura, 10 metros de largura, 5 baldes de tinta e 50 latas de spray.",
+        "15 metros de altura, 170 metros de largura, 180 baldes de tinta acrílica e 2.800 latas de spray."
+      ],
+      "hint": "Foque nos números exatos apresentados no texto sobre a altura, largura e latas de tinta spray.",
+      "correct_answer": "15 metros de altura, 170 metros de largura, 180 baldes de tinta acrílica e 2.800 latas de spray."
+    },
+    {
+      "question": "Ao conectar os assuntos trabalhados ao longo de toda a Unidade 4 (o cartaz de conscientização, a notícia sobre esportes adaptados e o mural 'Etnias'), é possível identificar princípios éticos e sociais em comum. Quais são esses princípios?",
+      "options": [
+        "O diálogo, a empatia e a arte são ferramentas poderosas para combater o preconceito.",
+        "Garantir acessibilidade e igualdade de oportunidades é dever de toda a sociedade.",
+        "O respeito às diferenças enriquecem a vida em sociedade e tornam o mundo mais interessante.",
+        "A sociedade deve exigir que todas as pessoas pensem e ajam exatamente da mesma maneira."
+      ],
+      "hint": "Reflita sobre as ideias transversais que unem todos os textos da unidade.",
+      "correct_answer": "O diálogo, a empatia e a arte são ferramentas poderosas para combater o preconceito."
+    },
+    {
+      "question": "Na abertura da Unidade 4, lê-se o título principal: 'PALAVRAS: MÁQUINA DE TRANSPORTAR IDEIAS'. Que metáfora esse título utiliza e o que ela busca explicar sobre a função da linguagem escrita e falada?",
+      "options": [
+        "Compara as palavras a um veículo capaz de levar pensamentos, sentimentos e conhecimentos de uma pessoa para outras pessoas em diferentes lugares e tempos.",
+        "Sugere que as pessoas devem parar de falar para usar apenas máquinas e robôs na comunicação.",
+        "Defende que somente palavras escritas em dicionários antigos têm o poder de ensinar algo novo.",
+        "Afirma que os livros precisam ser transportados apenas dentro de caminhões de carga pesada."
+      ],
+      "hint": "Pense em como um meio de transporte leva passageiros de um lugar para o outro, comparando com a comunicação.",
+      "correct_answer": "Compara as palavras a um veículo capaz de levar pensamentos, sentimentos e conhecimentos de uma pessoa para outras pessoas em diferentes lugares e tempos."
+    }
+
+  ],
+  "cartas": [
+    
+  {
+    "f": "Qual é a principal função de um cartaz de campanha de conscientização?",
+    "v": "Convidar a sociedade a refletir e a mudar de atitude diante de temas importantes para a população.\n"
+  },
+  {
+    "f": "Quais recursos são utilizados nos cartazes de conscientização para dar destaque às mensagens?",
+    "v": "Textos escritos, imagens chamativas, além de diferentes cores e formatos de letras.\n"
+  },
+  {
+    "f": "O que é o slogan de uma campanha de conscientização e qual a sua função?",
+    "v": "É uma frase curta que resume a ideia principal da campanha e chama a atenção do leitor visualmente.\n"
+  },
+  {
+    "f": "No cartaz sobre diversidade, o que significa a expressão 'Que tédio!' referente a pessoas todas iguais?",
+    "v": "Significa que um mundo sem diferenças não teria novidades e as pessoas ficariam na mesmice.\n"
+  },
+  {
+    "f": "Por que a diversidade é importante de acordo com o texto 'Viva as diferenças!'?",
+    "v": "Porque o mundo fica mais interessante graças à maneira de ser, pensar e agir de cada um, permitindo aprender com as diferenças.\n"
+  },
+  {
+    "f": "Quais diferenças são destacadas nos quadrinhos do cartaz sobre diversidade?",
+    "v": "Pessoas que andam de jeito diferente, falam de jeito diferente, não enxergam como todo mundo ou aprendem em ritmo mais lento.\n"
+  },
+  {
+    "f": "Qual o objetivo do destaque na palavra 'TODAS' no texto do cartaz?",
+    "v": "Reforçar que todas as pessoas, sem distinção, são importantes e têm contribuições a oferecer.\n"
+  },
+  {
+    "f": "Quem produziu o cartaz de conscientização 'Todos juntos, aprendendo com as diferenças!'?",
+    "v": "O Ministério da Saúde, em parceria com o Governo Federal e a Fundação Victor Civita.\n"
+  },
+  {
+    "f": "O que promove o projeto desenvolvido no município de Toledo, no Paraná?",
+    "v": "Promove a inclusão e a valorização de pessoas com deficiência física por meio do esporte.\n"
+  },
+  {
+    "f": "Qual é o nome da instituição responsável pelo projeto paradesportivo em Toledo (PR)?",
+    "v": "Clube Escolar Paradesportivo.\n"
+  },
+  {
+    "f": "Quantas crianças e adolescentes com deficiência são atendidos pelo projeto de Toledo desde 2006?",
+    "v": "Cinquenta crianças e adolescentes.\n"
+  },
+  {
+    "f": "Qual projeto social apoia o Clube Escolar Paradesportivo em Toledo?",
+    "v": "O Criança Esperança.\n"
+  },
+  {
+    "f": "Quais modalidades adaptadas são oferecidas no Clube Escolar Paradesportivo de Toledo?",
+    "v": "Aulas de tênis de mesa, dança e handball em cadeira de rodas, entre outras.\n"
+  },
+  {
+    "f": "Como as crianças surdas praticam capoeira no projeto paradesportivo de Toledo?",
+    "v": "Praticam ao ritmo de um berimbau imaginário, sentindo o som e a batida internamente.\n"
+  },
+  {
+    "f": "Quem é o atleta chamado de 'menino de ouro das quadras de Toledo' e qual esporte ele pratica?",
+    "v": "Leonardo Zuffo, que pratica parabadminton.\n"
+  },
+  {
+    "f": "Quantos troféus no Panamericano de parabadminton Leonardo Zuffo ajudou o Brasil a conquistar?",
+    "v": "Onze troféus no Panamericano.\n"
+  },
+  {
+    "f": "O que é um numeral na língua portuguesa?",
+    "v": "É a palavra que transmite a ideia de quantidade exata, multiplicação, divisão ou ordem em uma sequência.\n"
+  },
+  {
+    "f": "O que indicam os numerais cardinais?",
+    "v": "Indicam quantidades exatas, como em 'um', 'dois' e 'três'.\n"
+  },
+  {
+    "f": "O que indicam os numerais ordinais?",
+    "v": "Indicam a ordem de algo em uma sequência, como em 'primeiro', 'segundo' e 'terceiro'.\n"
+  },
+  {
+    "f": "O que indicam os numerais multiplicativos?",
+    "v": "Indicam uma quantidade multiplicada, como em 'dobro', 'duplo' e 'triplo'.\n"
+  },
+  {
+    "f": "O que indicam os numerais fracionários?",
+    "v": "Indicam uma quantidade dividida, como em 'meio', 'metade' e 'um terço'.\n"
+  },
+  {
+    "f": "Na frase 'Ele treina três horas e meia todos os dias', a palavra 'três' é qual tipo de numeral?",
+    "v": "Numeral cardinal.\n"
+  },
+  {
+    "f": "Na frase 'Nesta sexta, ocorreu a terceira edição do evento', a palavra 'terceira' é qual tipo de numeral?",
+    "v": "Numeral ordinal.\n"
+  },
+  {
+    "f": "Na frase 'O evento contou com o dobro de voluntários', a palavra 'dobro' pertence a qual classe de numeral?",
+    "v": "Numeral multiplicativo.\n"
+  },
+  {
+    "f": "Na frase 'O evento durou meio período do dia', a palavra 'meio' funciona como qual tipo de numeral?",
+    "v": "Numeral fracionário.\n"
+  },
+  {
+    "f": "Qual é a regra de som da letra H no início das palavras em língua portuguesa?",
+    "v": "A letra H no início de palavras não representa nenhum som.\n"
+  },
+  {
+    "f": "Quais são os três exemplos de palavras iniciadas com a letra H apresentados no final do capítulo?",
+    "v": "Homenagem, herói e hino.\n"
+  },
+  {
+    "f": "Como a seção '+Atitude' define a empatia?",
+    "v": "Como a habilidade de buscar entender e se colocar no lugar de outra pessoa.\n"
+  },
+  {
+    "f": "Quem produziu o mural de grafite 'Etnias' e qual a sua relação com o tema do capítulo?",
+    "v": "Eduardo Kobra; o mural valoriza as etnias e a diversidade e entrou para o Livro dos Recordes.\n"
+  },
+  {
+    "f": "Quais são as dimensões do mural 'Etnias', inaugurado nos Jogos Olímpicos de 2016?",
+    "v": "Possui 15 metros de altura e 170 metros de largura.\n"
+  }
+
+  ],
+  "faq": [
+        {
+      "p": "O que é um cartaz de campanha de conscientização e qual é a sua principal finalidade?",
+      "r": "Um cartaz de campanha de conscientização é um gênero textual do campo da atuação na vida pública projetado para convidar a sociedade a refletir e mudar de atitude sobre temas de grande relevância coletiva. Esse tipo de texto busca espalhar boas práticas, combater preconceitos e incentivar a convivência harmoniosa em comunidade."
+    },
+    {
+      "p": "Quais recursos visuais e verbais são utilizados nesses cartazes para atrair o leitor?",
+      "r": "Os cartazes combinam linguagens verbal e não verbal, utilizando frases curtas, imagens expressivas, cores vibrantes e variações nos formatos e tamanhos das letras. No cartaz da campanha escolar, o uso de letras maiúsculas e destacadas em palavras como \"TODAS\" serve para enfatizar que todas as pessoas têm contribuições a oferecer. Além disso, o texto contrapõe a ideia do \"tédio\" de um mundo onde todos fossem iguais à riqueza de conviver com quem anda, fala ou aprende em ritmos diferentes."
+    },
+    {
+      "p": "O que caracteriza o slogan de uma campanha publicitária ou de conscientização?",
+      "r": "O slogan é uma frase curta e marcante que resume o objetivo central da campanha e capta imediatamente a atenção visual do público. No material analisado, o slogan \"Todos juntos, aprendendo com as diferenças!\" sintetiza a ideia de que a diversidade humana torna o ambiente social e escolar mais rico e interessante."
+    },
+    {
+      "p": "Quem produziu o cartaz de conscientização analisado no capítulo?",
+      "r": "O cartaz intitulado \"Todos juntos, aprendendo com as diferenças!\" foi elaborado pelo Ministério da Saúde em parceria com o Governo Federal e a Fundação Victor Civita, no âmbito de iniciativas voltadas à promoção da equidade e da inclusão escolar."
+    },
+    {
+      "p": "Qual projeto social é retratado na notícia do capítulo e onde ele é realizado?",
+      "r": "A notícia destaca o trabalho desenvolvido pelo Clube Escolar Paradesportivo, localizado no município de Toledo, no Estado do Paraná. A instituição atua promovendo a inclusão social e a valorização de crianças e adolescentes com deficiência por meio do esporte adaptado."
+    },
+    {
+      "p": "Quantas pessoas são atendidas pelo Clube Escolar Paradesportivo e qual apoio o projeto recebe?",
+      "r": "Desde o ano de 2006, o projeto atende 50 crianças e adolescentes com diferentes tipos de deficiência física ou sensorial. Para manter suas atividades e auxiliar os atletas a conquistarem medalhas, a instituição conta com o apoio financeiro e institucional do projeto Criança Esperança."
+    },
+    {
+      "p": "Quais modalidades esportivas adaptadas são oferecidas na instituição?",
+      "r": "O Clube Escolar Paradesportivo oferece aulas de várias modalidades adaptadas, permitindo que a diversão caminhe junta com o desenvolvimento pessoal e social dos alunos. Entre as modalidades citadas no texto, destacam-se: 1) aulas de tênis de mesa em cadeira de rodas; 2) aulas de dança adaptada; 3) handball em cadeira de rodas; 4) prática inclusiva de capoeira; 5) parabadminton."
+    },
+    {
+      "p": "Como o projeto possibilita a prática de capoeira para crianças surdas?",
+      "r": "As crianças surdas praticam capoeira adaptando a percepção musical ao ritmo de um \"berimbau imaginário\". De acordo com o relato do professor no texto, os alunos não ouvem o som externamente, mas sentem a vibração e a batida ritmada internamente, comparando essa percepção ao pulsar do próprio coração."
+    },
+    {
+      "p": "Quem é Leonardo Zuffo e quais foram suas principais conquistas no esporte?",
+      "r": "Leonardo Zuffo é um jovem morador do oeste paranaense, nascido sem as duas pernas, reconhecido na reportagem como o \"menino de ouro das quadras de Toledo\". Praticante de parabadminton (modalidade semelhante ao tênis), Leonardo treina três horas e meia diariamente, mantendo-se no topo do ranking nacional e ajudando o Brasil a conquistar 11 troféus no Campeonato Panamericano. O atleta sintetiza sua determinação com a frase: \"É tudo da cabeça mesmo. Se você diz: 'eu posso fazer', você vai lá e consegue\"."
+    },
+    {
+      "p": "O que são numerais no estudo da gramática da língua portuguesa?",
+      "r": "Numerais são palavras que indicam quantidades exatas, a ordem de elementos em uma sequência, a multiplicação de uma quantidade ou a sua divisão em partes. Eles podem ser grafados tanto por meio de algarismos quanto por extenso."
+    },
+    {
+      "p": "Quais são as quatro classificações dos numerais apresentadas no capítulo?",
+      "r": "Os numerais dividem-se em quatro categorias de acordo com a ideia que transmitem ao texto. Cardinais: indicam quantidades exatas de seres ou objetos (um, dois, três, cinquenta, onze). Ordinais: indicam a posição ou ordem de algo em uma sequência (primeiro, segundo, terceira). Multiplicativos: indicam uma quantidade multiplicada (dobro, duplo, triplo, quádruplo). Fracionários: indicam uma quantidade dividida ou fração de um todo (meio, metade, um terço)."
+    },
+    {
+      "p": "Como os numerais funcionam em frases do cotidiano e em textos jornalísticos?",
+      "r": "Nos textos lidos no capítulo, os numerais servem para quantificar fatos com precisão e organizar informações cronológicas. Por exemplo, na frase \"Nesta sexta, ocorreu a terceira edição do evento\", a palavra terceira classifica-se como numeral ordinal. Já na frase \"O evento contou com o dobro de voluntários\", a palavra dobro é um numeral multiplicativo, enquanto em \"O evento durou meio período do dia\", a palavra meio atua como numeral fracionário."
+    },
+    {
+      "p": "Qual é a regra gramatical relativa ao som da letra H no início das palavras?",
+      "r": "Na língua portuguesa, a letra H no início da palavra não representa nenhum som (é foneticamente muda). Quando pronunciamos uma palavra iniciada por H, o som ouvido corresponde apenas à vogal que vem imediatamente após ela."
+    },
+    {
+      "p": "Quais exemplos de palavras iniciadas por H são destacados no capítulo?",
+      "r": "O capítulo apresenta diversos termos iniciados pela consoante H, destacando que a pronúncia inicia-se na vogal subsequente. Os principais exemplos são: homenagem (pronuncia-se com som inicial de o), herói (pronuncia-se com som inicial de e) e hino (pronuncia-se com som inicial de i)."
+    },
+    {
+      "p": "Como o capítulo define a habilidade de empatia na seção \"+Atitude\"?",
+      "r": "Na seção \"+Atitude\", a empatia é definida como a habilidade essencial para a vida em sociedade que consiste em buscar entender o outro e se colocar no lugar de outra pessoa. O texto ressalta que compreender os desafios vivenciados por pessoas com deficiência ou dificuldades de locomoção ajuda a construir uma postura de respeito e cooperação."
+    },
+    {
+      "p": "O que é a obra \"Etnias\", quem a criou e qual recorde ela alcançou?",
+      "r": "\"Etnias\" é um mural monumental de grafite criado pelo artista plástico brasileiro Eduardo Kobra por ocasião dos Jogos Olímpicos de 2016, no Rio de Janeiro. A obra retrata a união dos povos e a valorização das diferenças culturais, tendo entrado para o Livro dos Recordes (Guinness World Records) como o maior grafite do mundo."
+    },
+    {
+      "p": "Quais são os números e materiais impressionantes que envolvem o mural \"Etnias\"?",
+      "r": "De acordo com a seção \"De olho na imagem\", o mural tem 15 metros de altura por 170 metros de largura. Foram usados 180 baldes de tinta acrílica e 2.800 latas de tinta spray, além de 7 elevadores. O trabalho foi concluído em 45 dias de produção e inaugurado em 4 de agosto de 2016, na chegada da Chama Olímpica ao Rio de Janeiro."
+    }
+  ]
+}

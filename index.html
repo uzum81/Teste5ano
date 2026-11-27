@@ -1,140 +1,309 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aventura do Saber · 5º Ano</title>
+<title>Língua Portuguesa</title>
 <style>
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff}
-.sky{position:relative;overflow:hidden;min-height:100vh;padding:20px 14px 40px;
-  background:radial-gradient(ellipse at 20% 0%,#5b3fd1 0%,transparent 55%),radial-gradient(ellipse at 90% 30%,#1f7fd8 0%,transparent 50%),linear-gradient(180deg,#120a3a 0%,#1d1b5e 55%,#27407f 100%);
-  background-size:cover;background-position:center}
-.sky.img::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,8,40,.45),rgba(10,8,40,.55))}
-.star{position:absolute;background:#fff;border-radius:50%;animation:tw 3s ease-in-out infinite}
-@keyframes tw{0%,100%{opacity:.2;transform:scale(.8)}50%{opacity:1;transform:scale(1.3)}}
-.planet{position:absolute;border-radius:50%;opacity:.9;animation:drift 14s ease-in-out infinite alternate}
-.p1{width:90px;height:90px;top:6%;right:-20px;background:radial-gradient(circle at 30% 30%,#ffd27a,#e8892b 60%,#a64f10)}
-.p1::after{content:"";position:absolute;left:-18px;right:-18px;top:40%;height:14px;border:3px solid rgba(255,230,170,.7);border-radius:50%;transform:rotate(-14deg)}
-.p2{width:56px;height:56px;bottom:18%;left:-14px;background:radial-gradient(circle at 30% 30%,#9ff3d4,#1aa3a3 65%,#0b5f66);animation-delay:-5s}
-.p3{width:34px;height:34px;top:42%;left:15%;background:radial-gradient(circle at 30% 30%,#ffb3c7,#d94f70 70%);animation-delay:-9s}
-.p4{width:130px;height:130px;top:12%;left:15%;background:radial-gradient(circle at 70% 70%,#225599,#990000 10%);animation-delay:-9s}
-.p4::after{content:"";position:absolute;left: -18px;right: -18px;top:40%;height:14px;border:4px solid rgba(255,230,170,.7);border-radius:50%;transform:rotate(35deg)}	
-	
-@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-16px,22px)}}
-.rocket{position:absolute;font-size:60px;left:-60px;bottom:8%;animation:fly 12s linear infinite;z-index:1}
-@keyframes fly{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(120vw,-85vh) rotate(0)}}
-.wrap{position:relative;z-index:2;max-width:760px;margin:0 auto}
-h1{text-align:center;margin:6px 0 2px;font-size:clamp(28px,7vw,44px);line-height:1.1;text-shadow:0 3px 14px rgba(0,0,0,.45)}
-h1 span{display:inline-block;animation:wob 2.6s ease-in-out infinite}
-@keyframes wob{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
-.sub{text-align:center;margin:0 0 18px;opacity:.95;font-size:17px}
-.fact{display:block;width:100%;max-width:520px;margin:0 auto 22px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:2px dashed rgba(255,255,255,.55);color:#fff;border-radius:20px;padding:14px 16px;text-align:left;font:inherit;cursor:pointer;animation:glow 3s ease-in-out infinite}
-.fact b{display:block;color:#ffe27a;margin-bottom:2px}
-.fact small{display:block;opacity:.8;margin-top:6px;font-size:13px}
-@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(255,226,122,0)}50%{box-shadow:0 0 22px rgba(255,226,122,.45)}}
-.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
-.mat{width:calc(50% - 8px);aspect-ratio:1/.92;border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
-  text-decoration:none;color:#fff;font-weight:800;font-size:clamp(15px,4.4vw,19px);text-align:center;padding:8px;
-  background:var(--c);background:color-mix(in srgb,var(--c) 40%,transparent);box-shadow:inset 0 -8px 0 rgba(0,0,0,.18),inset 0 6px 0 rgba(255,255,255,.28),0 12px 22px rgba(0,0,0,.35);
-  animation:float 4s ease-in-out infinite;animation-delay:var(--d);transition:transform .15s}
-.mat .e{font-size:clamp(38px,12vw,56px);line-height:1;filter:drop-shadow(0 3px 3px rgba(0,0,0,.3))}
-.mat small{font-weight:500;font-size:12px;opacity:.92}
-.mat:hover,.mat:focus-visible{transform:scale(1.07) rotate(-2deg);outline:3px solid #fff}
-.mat:active{transform:scale(.95)}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-12px) rotate(1.5deg)}}
-@media(min-width:620px){.mat{width:calc(25% - 12px)}}
-.spark{position:fixed;pointer-events:none;font-size:22px;z-index:9;animation:pop .8s ease-out forwards}
-@keyframes pop{0%{opacity:1;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(1.4)}}
-.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(120px);background:#fff;color:#222;padding:12px 18px;border-radius:14px;font-weight:600;z-index:10;transition:transform .3s;max-width:90%;text-align:center}
-.toast.on{transform:translateX(-50%) translateY(0)}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{--c:#000099;--bg:#1536df;--card:#fff;--tx:#1f2430;--mut:#5d6479;--ok:#1b9e5a;--no:#122d70;--bd:#dfe3ee}
+@media(prefers-color-scheme:dark){:root{--bg:#161922;--card:#212633;--tx:#eef0f6;--mut:#a7adc0;--bd:#343b4d}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg) url("../02.jpg") center top/cover no-repeat;color:var(--tx);font-size:17px;line-height:1.45}
+header{position:relative;background:var(--c);color:#fff;padding:18px 16px 16px;text-align:center}
+header .em{font-size:40px;line-height:1}
+header h1{margin:4px 0 0;font-size:22px}
+header p{margin:2px 0 0;font-size:14px;opacity:.92}
+.cap-wrap{margin:12px auto 0;max-width:440px}
+.cap-sel{width:100%;appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='white' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 14px center;color:#fff;border:2px solid rgba(255,255,255,.65);border-radius:12px;padding:10px 38px 10px 14px;font-size:15px;font-weight:700;cursor:pointer;text-align:left}
+.cap-sel:focus{outline:none;background-color:rgba(255,255,255,.3)}
+.cap-sel option{background:#fff;color:#1f2430;font-weight:600}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px;position:sticky;top:0;background:var(--bg);z-index:5}
+nav button{border:2px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;padding:10px 2px;font-size:14px;font-weight:600;cursor:pointer}
+nav button b{display:block;font-size:20px}
+nav button.on{border-color:var(--c);background:var(--c);color:#fff}
+main{max-width:720px;margin:0 auto;padding:4px 12px 28px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:10px 0}
+details{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin:10px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none}
+summary::after{content:"＋";float:right;color:var(--c)}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 14px;color:var(--tx)}
+.btn{background:var(--c);color:#fff;border:0;border-radius:12px;padding:13px 20px;font-size:17px;font-weight:700;cursor:pointer;width:100%;margin-top:10px}
+.btn.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+.bar{height:10px;background:var(--bd);border-radius:9px;overflow:hidden;margin:6px 0 12px}
+.bar i{display:block;height:100%;background:var(--c);transition:width .3s}
+.meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
+.q{font-size:19px;font-weight:700;margin:6px 0 12px}
+.op{display:block;width:100%;text-align:left;background:var(--card);color:var(--tx);border:2px solid var(--bd);border-radius:12px;padding:13px 14px;margin:8px 0;font-size:17px;cursor:pointer}
+.op:active{transform:scale(.99)}
+.op.ok{border-color:var(--ok);background:rgba(27,158,90,.15)}
+.op.no{border-color:var(--no);background:rgba(214,69,61,.14)}
+.exp{margin-top:8px;padding:10px 12px;border-left:4px solid var(--c);background:var(--bg);border-radius:8px;font-size:15px}
+.big{font-size:56px;text-align:center;margin:6px 0}
+.center{text-align:center}
+.flash{min-height:190px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:22px;font-weight:700;cursor:pointer;border:3px dashed var(--c);border-radius:18px;padding:18px;background:var(--card);user-select:none}
+.flash.back{background:var(--c);color:#fff;border-style:solid}
+.flash small{display:block;font-size:13px;font-weight:500;opacity:.75;margin-top:8px}
+.row{display:flex;gap:8px}.row .btn{margin-top:10px}
+.vazio{text-align:center;color:var(--mut);padding:30px 10px}
+.voltar{position:absolute;top:10px;left:10px;display:flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.22);color:#fff;text-decoration:none;font-weight:700;font-size:15px;
+  padding:8px 14px;border-radius:999px;border:2px solid rgba(255,255,255,.6);
+  box-shadow:0 3px 8px rgba(0,0,0,.2);transition:transform .15s}
+.voltar:hover,.voltar:focus-visible{transform:scale(1.07);background:rgba(255,255,255,.35)}
+.voltar:active{transform:scale(.95)}
+.voltar span{font-size:18px;line-height:1}
 </style></head><body>
-<div class="sky" id="sky">
-  <div class="planet p1"></div><div class="planet p2"></div><div class="planet p3"></div><div class="planet p4"></div>
-  <div class="rocket">🚀</div>
-  <div class="wrap">
-    <h1><span>🌟</span> Aventura do Saber <span>🌟</span></h1>
-    <p class="sub">5º ano · Escolha uma matéria e bora estudar para as provas!</p>
-    <button class="fact" id="fact" type="button"><b>🤔 Você sabia?</b><span id="ft"></span><small>Toque para outra curiosidade</small></button>
-    <div class="grid" id="grid"></div>
+<header>
+  <a class="voltar" href="../" target="_top" rel="noopener"><span>⬅️</span> Início</a>
+  <div class="em" id="em"></div>
+  <h1 id="tt"></h1>
+  <p id="sub"></p>
+  <div class="cap-wrap" id="cap-wrap" hidden>
+    <select class="cap-sel" id="cap-sel" aria-label="Selecionar capítulo"></select>
   </div>
-</div>
-<div class="toast" id="toast"></div>
+</header>
+<nav id="nav"></nav>
+<main id="app"></main>
 
 <script>
 /* ==========================================================
-   ÁREA DE CONFIGURAÇÃO — EDITE AQUI
+   ÁREA DE CONTEÚDO — CONFIGURAÇÃO DA MATÉRIA E CAPÍTULOS
    ----------------------------------------------------------
-   1) LINKS: troque cada "COLE_AQUI" pelo endereço completo da
-      página da matéria no seu Google Sites
-      (ex.: "https://sites.google.com/view/nome-do-site/matematica").
-   2) IMAGEM DE FUNDO (opcional): cole o endereço de uma imagem
-      (link direto, terminando em .jpg/.png) em IMAGEM_FUNDO.
-      Se deixar vazio, aparece o céu animado com planetas.
-   3) CURIOSIDADES: inclua ou apague frases na lista FATOS.
+   Adicione um item na lista "capitulos" para cada capítulo do
+   livro e aponte para o respectivo arquivo .json na pasta.
    ========================================================== */
-const IMAGEM_FUNDO = "02.jpg";
+const CONTEUDO = {
+  id: "portugues",
+  emoji: "📚",
+  titulo: "Língua Portuguesa",
+  subtitulo: "Leitura, Escrita e Gramática",
+  capitulos: [
+    { id: "cap1", nome: "Capítulo 1 · Em breve 01", arquivo: "cap1.json" },
+    { id: "cap2", nome: "Capítulo 2 · Em breve", arquivo: "cap2.json" },
+    { id: "cap3", nome: "Capítulo 3 · Em breve", arquivo: "cap3.json" },
+    { id: "cap4", nome: "Capítulo 4 · Em breve", arquivo: "cap4.json" },
+    { id: "cap5", nome: "Capítulo 5 · Em breve", arquivo: "cap5.json" },
+    { id: "cap6", nome: "Capítulo 6 · Em breve", arquivo: "cap6.json" },
+    { id: "cap7", nome: "Capítulo 7 · Em breve", arquivo: "cap7.json" },
+    { id: "cap8", nome: "Capítulo 8 · Em breve", arquivo: "cap8.json" },
+    { id: "cap9", nome: "Capítulo 9 · Em breve", arquivo: "cap9.json" },
+    { id: "cap10", nome: "Capítulo 10 · Em breve", arquivo: "cap10.json" },
+    { id: "cap11", nome: "Capítulo 11 · Em breve", arquivo: "cap11.json" },
+    { id: "cap12", nome: "Capítulo 12 · Em breve", arquivo: "cap12.json" },
+    { id: "cap13", nome: "Capítulo 13 · Em breve", arquivo: "cap13.json" },
+    { id: "cap14", nome: "Capítulo 14 · Em breve", arquivo: "cap14.json" },
+    { id: "cap15", nome: "Capítulo 15 · Em breve", arquivo: "cap15.json" },
+    { id: "cap16", nome: "Capítulo 16 · Escritores e seus livros maravilhosos", arquivo: "cap16.json" }
+  ]
+};
+/* ============== FIM DA ÁREA DE CONTEÚDO ================== */
 
-const MATERIAS = [
-  {nome:"Português",  emoji:"📚", sub:"ler, escrever, gramática", cor:"#000099", url:"/portugues/index.html"},
-  {nome:"English",    emoji:"🌎", sub:"English time!",            cor:"#2f7fd8", url:"/ingles/index.html"},
-  {nome:"Matemática", emoji:"🧮", sub:"desafios e lógica",        cor:"#e8892b", url:"/matematica/index.html"},
-  {nome:"Ciências",   emoji:"🔬", sub:"natureza e experimentos",  cor:"#2e9e5b", url:"/ciencias/index.html"},
-  {nome:"História",   emoji:"🏛️", sub:"povos e culturas",         cor:"#b5703a", url:"/historia/index.html"},
-  {nome:"Geografia",  emoji:"🗺️", sub:"mapas e lugares",          cor:"#1aa3a3", url:"/geografia/index.html"},
-  {nome:"Arte",       emoji:"🎨", sub:"Land Art e criação",       cor:"#8e5bd6", url:"/arte/index.html"}
-];
+const RODADA = 30; // nº de perguntas por partida do quiz
+const C = CONTEUDO, $ = s => document.querySelector(s);
+const esc = t => String(t==null?"":t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m])).replace(/\n/g,"<br>");
+const shuf = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]} return a };
+const vazio = (m)=>`<div class="vazio"><div class="big">🚧</div>${m||"Ainda não há conteúdo aqui. Volte em breve!"}</div>`;
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 
-const FATOS = [
-  "O pai do Yúri adora fazer isso. 💻",
-  "Um dia em Vênus dura mais do que um ano em Vênus! Um ano em Vênus (tempo que o planeta leva para dar uma volta ao redor do Sol) dura cerca de 225 dias terrestres.Um dia em Vênus (tempo de rotação completa sobre seu próprio eixo) dura cerca de 243 dias terrestres. Por isso, um dia em Vênus dura mais do que um ano em Vênus. 🪐",
-  "O polvo tem três corações. 🐙",
-  "O mel pode durar milhares de anos sem estragar. 🍯",
-  "As formigas conseguem carregar dezenas de vezes o próprio peso. 🐜",
-  "Um bilhão tem nove zeros. 🔢",
-  "Na Land Art, o vento e a chuva podem mudar a obra com o tempo. 🍃",
-  "A palavra “abacaxi” vem da língua tupi. 🍍",
-  "Em inglês, “cat” é gato e “book” é livro! 🐱📘",
-  "O Brasil tem 26 estados e o Distrito Federal. 🇧🇷"
-];
-/* ============== FIM DA ÁREA DE CONFIGURAÇÃO ============== */
+$("#em").textContent = C.emoji;
+$("#tt").textContent = C.titulo;
+$("#sub").textContent = C.subtitulo || "";
 
-const $=s=>document.querySelector(s), sky=$("#sky");
-if(IMAGEM_FUNDO){ sky.classList.add("img"); sky.style.backgroundImage=`url("${IMAGEM_FUNDO.replace(/"/g,"")}")`; }
+const TABS=[["resumo","📖","Resumo"],["quiz","🎯","Quiz"],["cartas","🃏","Cartas"],["faq","❓","FAQ"]];
+$("#nav").innerHTML = TABS.map(t=>`<button data-t="${t[0]}"><b>${t[1]}</b>${t[2]}</button>`).join("");
+$("#nav").onclick = e => { const b=e.target.closest("button"); if(b) go(b.dataset.t) };
 
-/* estrelas */
-for(let i=0;i<55;i++){
-  const s=document.createElement("i"), z=1+Math.random()*2.5;
-  s.className="star";
-  s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;width:${z}px;height:${z}px;animation-delay:${Math.random()*3}s;animation-duration:${2+Math.random()*3}s`;
-  sky.appendChild(s);
+let tabAtual = "resumo";
+let capAtual = "";
+let dadosCap = { resumo:[], quiz:[], cartas:[], faq:[] };
+const cacheCaps = {};
+
+/* ---------- SELETOR DE CAPÍTULOS ---------- */
+function initCapitulos(){
+  const caps = C.capitulos || [];
+  if(!caps.length){ $("#app").innerHTML = vazio("Nenhum capítulo configurado."); return; }
+
+  const sel = $("#cap-sel");
+  let opts = caps.map(c => `<option value="${esc(c.id)}">${esc(c.nome)}</option>`).join("");
+  if(caps.length > 1){
+    opts += `<option value="todos">🌟 Todos os capítulos (Revisão geral)</option>`;
+  }
+  sel.innerHTML = opts;
+  $("#cap-wrap").hidden = false;
+
+  // Permite abrir direto em um capítulo via URL (ex: 1-portugues.html?cap=cap2)
+  const paramCap = new URLSearchParams(location.search).get("cap");
+  const existe = caps.some(c => c.id === paramCap) || paramCap === "todos";
+  capAtual = existe ? paramCap : caps[0].id;
+  sel.value = capAtual;
+
+  sel.onchange = () => {
+    capAtual = sel.value;
+    carregarCapitulo(capAtual);
+  };
+
+  carregarCapitulo(capAtual);
 }
 
-/* botões das matérias */
-const esc=t=>String(t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
-$("#grid").innerHTML=MATERIAS.map((m,i)=>
-  `<a class="mat" style="--c:${m.cor};--d:${(i*.45).toFixed(2)}s" href="${esc(m.url)}" target="_top" rel="noopener" data-u="${esc(m.url)}">
-     <span class="e">${m.emoji}</span>${esc(m.nome)}<small>${esc(m.sub)}</small></a>`).join("");
+function normalizarDados(raw){
+  if(!raw || typeof raw !== "object") return { resumo:[], quiz:[], cartas:[], faq:[] };
+  return {
+    resumo: Array.isArray(raw.resumo) ? raw.resumo : [],
+    quiz: Array.isArray(raw.questions) ? raw.questions : (Array.isArray(raw.quiz) ? raw.quiz : []),
+    cartas: Array.isArray(raw.cartas) ? raw.cartas : [],
+    faq: Array.isArray(raw.faq) ? raw.faq : []
+  };
+}
 
-/* aviso + faíscas ao tocar */
-function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),2600)}
-function sparks(x,y){
-  for(let i=0;i<7;i++){
-    const s=document.createElement("span"), a=Math.random()*6.28, d=40+Math.random()*50;
-    s.className="spark"; s.textContent=["✨","⭐","💫"][i%3];
-    s.style.cssText=`left:${x}px;top:${y}px;--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d}px`;
-    document.body.appendChild(s); setTimeout(()=>s.remove(),850);
+/* Pasta desta página, sempre terminando em "/". Funciona com /portugues, /portugues/ e /portugues/index.html */
+const PASTA = (() => {
+  const p = location.pathname;
+  if(/\.[a-z0-9]+$/i.test(p)) return p.replace(/[^/]*$/, "");
+  return p.endsWith("/") ? p : p + "/";
+})();
+
+async function buscarJson(arquivo){
+  const url = PASTA + arquivo;
+  const r = await fetch(url, { cache: "no-store" });
+  if(!r.ok) throw new Error("HTTP " + r.status + " em " + url);
+  try{ return normalizarDados(await r.json()); }
+  catch(e){ throw new Error("JSON inválido em " + url + " (" + e.message + ")"); }
+}
+
+async function carregarCapitulo(id){
+  if(cacheCaps[id]){
+    dadosCap = cacheCaps[id];
+    go(tabAtual);
+    return;
+  }
+
+  $("#app").innerHTML = `<div class="vazio"><div class="big">⏳</div>Carregando conteúdo...</div>`;
+
+  if(id === "todos"){
+    const resultados = await Promise.allSettled(
+      C.capitulos.map(async c => {
+        if(!cacheCaps[c.id]) cacheCaps[c.id] = await buscarJson(c.arquivo);
+        return cacheCaps[c.id];
+      })
+    );
+    const combinado = { resumo:[], quiz:[], cartas:[], faq:[] };
+    resultados.forEach(res => {
+      if(res.status === "fulfilled"){
+        combinado.resumo.push(...res.value.resumo);
+        combinado.quiz.push(...res.value.quiz);
+        combinado.cartas.push(...res.value.cartas);
+        combinado.faq.push(...res.value.faq);
+      }
+    });
+    cacheCaps["todos"] = combinado;
+    dadosCap = combinado;
+    go(tabAtual);
+    return;
+  }
+
+  const capObj = C.capitulos.find(c => c.id === id);
+  try{
+    const dados = await buscarJson(capObj.arquivo);
+    cacheCaps[id] = dados;
+    dadosCap = dados;
+    go(tabAtual);
+  }catch(e){
+    dadosCap = { resumo:[], quiz:[], cartas:[], faq:[] };
+    console.error(e);
+    $("#app").innerHTML = vazio(`Ainda não há conteúdo publicado para <b>${esc(capObj.nome)}</b>.<br><small>${esc(e.message)}</small>`);
   }
 }
-$("#grid").addEventListener("click",e=>{
-  const a=e.target.closest("a.mat"); if(!a) return;
-  sparks(e.clientX,e.clientY);
-  if(a.dataset.u==="COLE_AQUI"||!a.dataset.u){ e.preventDefault(); toast("🚧 Esta missão ainda está sendo preparada!"); }
-});
 
-/* curiosidades */
-let fi=Math.floor(Math.random()*FATOS.length);
-function fato(){ $("#ft").textContent=FATOS[fi]; }
-$("#fact").onclick=e=>{ fi=(fi+1)%FATOS.length; fato(); sparks(e.clientX,e.clientY); };
-fato();
-</script></body></html>
+function go(t){
+  tabAtual = t;
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+  ({resumo,quiz:startQuiz,cartas,faq})[t]();
+  window.scrollTo(0,0);
+}
+
+/* ---------- RESUMO ---------- */
+function resumo(){
+  const r = dadosCap.resumo || [];
+  $("#app").innerHTML = r.length ? r.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(x.titulo)}</summary><p>${esc(x.texto)}</p></details>`).join("") : vazio();
+}
+
+/* ---------- FAQ ---------- */
+function faq(){
+  const r = dadosCap.faq || [];
+  $("#app").innerHTML = r.length ? r.map(x=>`<details><summary>${esc(x.p)}</summary><p>${esc(x.r)}</p></details>`).join("") : vazio();
+}
+
+/* ---------- QUIZ ---------- */
+let Q=[],qi=0,sc=0,done=false;
+function startQuiz(){
+  const raw = dadosCap.quiz || [];
+  const validas = raw.filter(q => Array.isArray(q.options) ? (q.options.length > 0 && q.correct_answer) : (Array.isArray(q.o) && q.o.length > 0));
+  if(!validas.length){ $("#app").innerHTML=vazio("Ainda não há perguntas neste quiz. Volte em breve!"); return }
+  Q=shuf(validas).slice(0,RODADA).map(q=>{
+    if(q.question !== undefined){
+      const respCerta = String(q.correct_answer).trim();
+      return {
+        p: q.question,
+        dica: q.hint || "",
+        e: q.explanation || "",
+        o: shuf(q.options.map(t => ({ t, ok: String(t).trim() === respCerta })))
+      };
+    }
+    return { p: q.p, dica: q.dica || "", e: q.e || "", o: shuf(q.o.map((t,i) => ({ t, ok: i === q.c }))) };
+  });
+  qi=0; sc=0; showQ();
+}
+function showQ(){
+  if(qi>=Q.length) return fim();
+  done=false; const q=Q[qi], pct=Math.round(qi/Q.length*100), best=store.get(`best_${C.id}_${capAtual}`);
+  $("#app").innerHTML=`<div class="card">
+    <div class="meta"><span>Pergunta ${qi+1} de ${Q.length}</span><span>⭐ ${sc}${best?` · recorde ${best}`:""}</span></div>
+    <div class="bar"><i style="width:${pct}%"></i></div>
+    <div class="q">${esc(q.p)}</div>
+    ${q.dica?`<div id="dica-box"><button class="btn sec" id="btn-dica" style="padding:8px 12px;font-size:14px;margin:0 0 10px;width:auto">💡 Ver dica</button></div>`:""}
+    ${q.o.map((o,i)=>`<button class="op" data-i="${i}">${esc(o.t)}</button>`).join("")}
+    <div id="fb"></div></div>`;
+  if(q.dica) $("#btn-dica").onclick=()=>{ $("#dica-box").innerHTML=`<div class="exp" style="margin:0 0 10px">💡 <b>Dica:</b> ${esc(q.dica)}</div>` };
+  document.querySelectorAll(".op").forEach(b=>b.onclick=()=>resp(+b.dataset.i));
+}
+function resp(i){
+  if(done) return; done=true; const q=Q[qi], ok=q.o[i].ok; if(ok) sc++;
+  document.querySelectorAll(".op").forEach((b,k)=>{ if(q.o[k].ok) b.classList.add("ok"); else if(k===i) b.classList.add("no") });
+  $("#fb").innerHTML=`<div class="exp">${ok?"🎉 <b>Muito bem!</b>":"💡 <b>Quase!</b> A resposta certa está em verde."}${q.e?"<br>"+esc(q.e):""}</div>
+    <button class="btn" id="nx">${qi+1<Q.length?"Próxima ➜":"Ver resultado 🏁"}</button>`;
+  $("#nx").onclick=()=>{qi++;showQ()};
+}
+function fim(){
+  const chaveRecorde = `best_${C.id}_${capAtual}`;
+  const r=sc/Q.length, st=r>=.9?3:r>=.6?2:r>=.3?1:0, best=+store.get(chaveRecorde)||0;
+  if(sc>best) store.set(chaveRecorde,sc);
+  $("#app").innerHTML=`<div class="card center"><div class="big">${"⭐".repeat(st)||"💪"}</div>
+    <h2>${sc} de ${Q.length} acertos</h2>
+    <p>${st===3?"Incrível! Você mandou muito bem!":st>=1?"Bom trabalho! Que tal tentar de novo?":"Continue praticando, você chega lá!"}</p>
+    <button class="btn" id="again">Jogar de novo 🔁</button>
+    <button class="btn sec" id="rev">Estudar o resumo 📖</button></div>`;
+  $("#again").onclick=startQuiz; $("#rev").onclick=()=>go("resumo");
+}
+
+/* ---------- CARTAS ---------- */
+let D=[],ci=0,back=false;
+function cartas(){
+  const lista = dadosCap.cartas || [];
+  if(!lista.length){ $("#app").innerHTML=vazio("Ainda não há cartas. Volte em breve!"); return }
+  D=shuf(lista); ci=0; back=false; showCard();
+}
+function showCard(){
+  const c=D[ci];
+  $("#app").innerHTML=`<div class="meta" style="margin-top:10px"><span>Carta ${ci+1} de ${D.length}</span><span>Toque na carta para virar</span></div>
+    <div class="bar"><i style="width:${(ci+1)/D.length*100}%"></i></div>
+    <div class="flash ${back?"back":""}" id="fl">${esc(back?c.v:c.f)}<small>${back?"resposta":"pergunta"}</small></div>
+    <div class="row"><button class="btn sec" id="pv">⬅ Anterior</button><button class="btn" id="nt">Próxima ➜</button></div>
+    <button class="btn sec" id="sh">🔀 Embaralhar</button>`;
+  $("#fl").onclick=()=>{back=!back;showCard()};
+  $("#pv").onclick=()=>{ci=(ci-1+D.length)%D.length;back=false;showCard()};
+  $("#nt").onclick=()=>{ci=(ci+1)%D.length;back=false;showCard()};
+  $("#sh").onclick=cartas;
+}
+
+initCapitulos();
+</script>
+</body></html>
